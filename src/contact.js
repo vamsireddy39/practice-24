@@ -1,12 +1,9 @@
 import React from 'react'
-
 import Layout from './Layout';
 import './contact.css'
 
 export default function Contact() {
   return (
-   
-   
     <Layout>
         <section class="contact-area content1">
     <div class="custom-container">
@@ -15,7 +12,8 @@ export default function Contact() {
                 <div class="contact-form-body">
                     <h5 class="section-subtitle">Contact</h5>
                     <h1 class="section-title">Lets get in touch</h1>
-                    <p>You can reach us anytime via <a href="mailto:bluebase@mail.com">bluebase@mail.com</a></p>
+                    <p>You can reach us anytime via <a href="mailto:contact@lakshya-soft.com">
+                    contact@lakshya-soft.com</a></p>
                     <form action="assets/mail/contact.php" method="POST" class="contact-form">
                         <div class="input-row">
                             <div class="input-group">
@@ -107,7 +105,7 @@ export default function Contact() {
                         <img src="./assets/imgs/support-icon.svg" alt="Support" />
                         <h3>Contact Info</h3>
                         <p>
-                            +1 455 1482 236 <br></br> Bluebase@mail.com
+                            +1 455 1482 236 <br></br> contact@lakshya-soft.com
                         </p>
                     </div>
                     <div class="contact-office-info contact-info">

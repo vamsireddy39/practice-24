@@ -1,0 +1,20 @@
+.social-icons a {
+    color:white;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+  }
+  
+  .social-icons a:hover {
+    color: #007bff; /* Changes color on hover */
+  }
+  .lakshyalogo{
+    height:100px;
+    width:130px;
+  }
+  .rightside {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    grid-template-rows: auto auto;  /* 2 rows */
+    gap: 10px;
+  }
