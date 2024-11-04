@@ -13,9 +13,8 @@ export default function Hcm() {
                             <h5 class="section-subtitle">Development</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
-                                <br></br>
-                                and maintaining software applications and systems.</p>
+                            <p>Human Capital Management (HCM) refers to the comprehensive set of practices and processes that organizations use to manage their workforce effectively. It encompasses various functions related to recruiting, 
+                                hiring, training, developing, and retaining employees.</p>
                         </div>
                     </div>
                 </div>
@@ -90,42 +89,47 @@ export default function Hcm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in Customized Software Development
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Requirement Analysis and Planning</h3>
+                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
+                                 and outlining project requirements. Clear and precise documentation
+                                 is created to guide development and ensure alignment with the client’s vision. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Design and Prototyping</h3>
+                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
+                                 feedback and adjustments before full-scale development.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Development and Coding</h3>
+                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
+                                 and ensuring alignment with business processes.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Testing and Quality Assurance</h3>
+                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
+                                intended across all devices and environments.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Deployment and Integration</h3>
+                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
+                                This may also include user training to facilitate a smooth transition.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Ongoing Support and Maintenance</h3>
+                            <p>Custom software typically comes with continued support and maintenance,
+                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
                         </div>
                     </div>
                 </div>

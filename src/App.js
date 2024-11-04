@@ -12,6 +12,7 @@ import Erp from './Services/Erp';
 import Psm from './Services/psm';
 import Epm from  './solutions/Epm';
 import Hcm from  './solutions/Hcm';
+
 import Banks from './fields/Banks';
 import Healthcare from './fields/Healthcare';
 import Hotels from './fields/Hotels';
@@ -42,6 +43,7 @@ function App() {
           <Route path="/erp" element={<Erp/>} />
           <Route path="/psm" element={<Psm />} />
           <Route path="/epm" element={<Epm />} />
+          <Route path="/hcm" element={<Hcm/>} />
           <Route path="/Banks" element={<Banks/>} />
           <Route path="/healthcare" element={<Healthcare/>} />
           <Route path="/hotels" element={<Hotels/>} />

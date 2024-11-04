@@ -6,7 +6,7 @@ import Contact from './contact';
 const Home = () => {
   return (
     <Layout>
-         <section class="hero-empowerment-area content1">
+         <section class="hero-empowerment-area content2">
           <div class="custom-container">
             <div class="custom-row align-items-center">
               <div class="hero-empowerment-left-content">

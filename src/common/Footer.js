@@ -84,6 +84,7 @@ export default function Footer() {
             </div>
         </div>
     </div>
+    
 
     <div class="footer-bottom">
         <div class="custom-container">
@@ -154,7 +155,7 @@ export default function Footer() {
                         </ul>
                     </div> */}
 
-                </div>
+                 </div> 
 
                 <div class="footer-contact-info">
                     <div class="footer-contact-info-item">
@@ -172,6 +173,8 @@ export default function Footer() {
                         </p>
                     </div>
                 </div>
+              
+                
             </div>
         </div>
     </div>
@@ -194,7 +197,7 @@ export default function Footer() {
                     </a></li>
                 </ul>
 
-                <p>&copy; 2023 All rights reserved by <a href="https://themeforest.net/user/wordpressriver/portfolio">WordpressRiver</a></p>
+                <p>&copy; 2024 All rights reserved by Lakshya Software Technologies</p>
             </div>
         </div>
     </div>

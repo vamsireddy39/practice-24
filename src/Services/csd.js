@@ -14,7 +14,7 @@ export default function Csd () {
                             <h5 class="section-subtitle">Development</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
+                            <p>Customized software development is an investment that, when done right, results in a powerful, flexible, and scalable solution tailored to the business's unique needs. With a dedicated development approach, custom software can drive operational improvements, enhance customer satisfaction, and support long-term growth.
                                 <br></br>
                                 and maintaining software applications and systems.</p>
                         </div>
@@ -40,11 +40,11 @@ export default function Csd () {
                 <div class="about-service7-body d-flex align-items-center">
                     <div class="about-service7-content">
                         <div class="section-header">
-                            <h5 class="section-subtitle">SOFTWARE DEVELOPMENT</h5>
+                            <h5 class="section-subtitle"> CUSTOMIZED SOFTWARE DEVELOPMENT</h5>
                             <h1 class="section-title">Engine of progress</h1>
                             <p>Development as stone of innovation.</p>
                         </div>
-                        <p>Software development is the stab process of designing, programming, solids to testing, and maintaining software as the applications and systems. It empowers us to turn ideas</p>
+                        <p>Software desolids to testing, and maintaining software as the applications and systems. It empowers us to turn ideas</p>
                         <p>Software developers, often rest referred to as coders or programmers, are sat the creative minds behind the digital innovations we use daily. They possess a unique blend of</p>
                         <p>Developers write lines of code by state using programming languages such as Python, Java, JavaScript, and C++, </p>
                     </div>
@@ -69,13 +69,16 @@ export default function Csd () {
                     <div class="content-box">
                         <h5 class="section-subtitle">IMPORTANCE</h5>
                         <h1 class="section-title">The Role of Developers</h1>
-                        <p>Software developers, often referred to as coders or programmers, are the creative minds behind the digital innovations we use daily.</p>
+                        <p>In customized software development, developers play a central role in transforming a
+                             client’s unique requirements into a functional, efficient, and scalable solution. 
+                             They not only code the software but also collaborate with stakeholders, ensure quality, and provide ongoing support. 
+                            Here’s a closer look at their roles and responsibilities:</p>
                         <ul>
                             <li>
-                                <i class="las la-check"></i> PPD Development
+                                <i class="las la-check"></i> Requirement Analysis and Gathering
                             </li>
                             <li>
-                                <i class="las la-check"></i> Easy to Use
+                                <i class="las la-check"></i> System Design and Architecture
                             </li>
                         </ul>
                     </div>
@@ -91,42 +94,47 @@ export default function Csd () {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in Customized Software Development
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Requirement Analysis and Planning</h3>
+                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
+                                 and outlining project requirements. Clear and precise documentation
+                                 is created to guide development and ensure alignment with the client’s vision. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Design and Prototyping</h3>
+                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
+                                 feedback and adjustments before full-scale development.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Development and Coding</h3>
+                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
+                                 and ensuring alignment with business processes.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Testing and Quality Assurance</h3>
+                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
+                                intended across all devices and environments.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Deployment and Integration</h3>
+                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
+                                This may also include user training to facilitate a smooth transition.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Ongoing Support and Maintenance</h3>
+                            <p>Custom software typically comes with continued support and maintenance,
+                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
                         </div>
                     </div>
                 </div>

@@ -38,7 +38,7 @@ export default function Header() {
             </a>
 
             <div class="header-left-right">
-              <a href="contact.html" class="theme-btn">Contact Us</a>
+              <a href="./contact" class="theme-btn">Contact Us</a>
               <span class="menu-bar">
                 <i class="las la-bars"></i>
               </span>
@@ -215,17 +215,7 @@ export default function Header() {
                                   
                                 </ul>
                               </div>
-                              <div class="mega-menu-link">
-                                <h3>Our Fields</h3>
-                                <ul>
-                                  <li><a href="./healthcare">Healthcare</a></li>
-                                  <li><a href="./banks">Banks</a></li>
-                                  <li><a href="./logistics">Logistics</a></li>
-                                  <li><a href="./supermarkets">Supermarkets</a></li>
-                                  <li><a href="./industries">Industries</a></li>
-                                  <li><a href="./hotels">Hotels</a></li>
-                                </ul>
-                              </div>
+                              
                             </div>
                           </div>
 
@@ -320,17 +310,7 @@ export default function Header() {
                                   <li><a href="service-details.html">CRM Solutions</a></li>
                                 </ul>
                               </div>
-                              <div class="mega-menu-link">
-                                <h3>Our Fields</h3>
-                                <ul>
-                                  <li><a href="./healthcare">Healthcare</a></li>
-                                  <li><a href="./banks">Banks</a></li>
-                                  <li><a href="./logistics">Logistics</a></li>
-                                  <li><a href="./supermarkets">Supermarkets</a></li>
-                                  <li><a href="./industries">Industries</a></li>
-                                  <li><a href="./hotels">Hotels</a></li>
-                                </ul>
-                              </div>
+                              
                             </div>
                           </div>
 

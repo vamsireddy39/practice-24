@@ -49,7 +49,7 @@ export default function Carrers() {
 
 
       
-        <section class="service-area service-black-area">
+        {/* <section class="service-area service-black-area">
             <div class="custom-container">
                 <div class="service-section-header section-header d-flex align-items-end justify-content-between">
                     <div class="left">
@@ -118,11 +118,11 @@ export default function Carrers() {
                     </div>
                 </div>
             </div>
-        </section>
+        </section> */}
 
 
         
-        <section class="career-area">
+        {/* <section class="career-area">
             <div class="custom-container">
                 <div class="career-body d-flex">
                     <div class="career-left">
@@ -172,7 +172,7 @@ export default function Carrers() {
                     </div>
                 </div>
             </div>
-        </section>
+        </section> */}
 
 
         
@@ -184,10 +184,12 @@ export default function Carrers() {
                     </div>
 
                     <div class="content-box">
-                        <h1>Why our services are <br/>
+                        <h1>Why our services are 
                             better than others?</h1>
-                        <p>We don't believe in a one-size-fit-all approach. Our services are carefully customized to suit your specific need, ensuring you to achieve your goals.</p>
-                        <p>We believe in delivering value that extends  your beyond the immediate project. Our services are designed to provide a long-term benefits.</p>
+                        <p>At Lakshya Software Technologies, we believe our careers are uniquely positioned to stand out in the competitive tech landscape due to our distinct approach and values. Here are several key differentiators that make careers 
+                            at Lakshya not only rewarding but also transformative for our team members:</p>
+                            <p>Our culture emphasizes innovation and creativity. We encourage our employees to think outside the box and take ownership of their projects. This empowerment fosters a dynamic environment where new ideas are welcomed,
+                                 leading to groundbreaking solutions that set us apart in the industry.</p>
                         <ul>
                             <li>
                                 <i class="las la-check"></i> PPD Development
@@ -203,7 +205,7 @@ export default function Carrers() {
 
 
         
-        <section class="cta-area cta-style-3">
+        {/* <section class="cta-area cta-style-3">
             <div class="custom-container">
                 <div class="cta-body text-center">
                     <img src="./assets/imgs/bg-shape-11.svg" alt="Shape" class="animation-slide-left bg-shape"/>
@@ -223,11 +225,11 @@ export default function Carrers() {
 
                 </div>
             </div>
-        </section>
+        </section> */}
 
 
         
-        <section class="our-team-2-area our-team-3-area">
+        {/* <section class="our-team-2-area our-team-3-area">
             <div class="custom-container">
                 <div class="our-team-inner">
                     <img src="./assets/imgs/bg-shape-mentors.svg" alt="Shape" class="animation-slide-left bg-shape" />
@@ -304,7 +306,7 @@ export default function Carrers() {
                     </div>
                 </div>
             </div>
-        </section>
+        </section> */}
 
         
         <section class="contact-area">
