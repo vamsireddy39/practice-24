@@ -111,7 +111,10 @@ export default function Contact() {
                     <div class="contact-office-info contact-info">
                         <img src="./assets/imgs/map-icon.svg" alt="Map" />
                         <h3>Visit our office</h3>
-                        <p>16/9, Down Street Edinburgh, Scotland United Kingdom</p>
+                        <p>LAKSHYA SOFTWARE TECHNOLOGIES
+PRIVATE LIMITED, DNO 1-89/A/7, PLOT NO 7,
+3RD FLOOR, , TRENDZ AXIS, HYDERABAD,
+MADHAPUR, SERILINGAMPALLY, RANGAREDDY,  Telangana, 500081.</p>
                     </div>
 
                     <ul class="contact-social-links">
