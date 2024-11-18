@@ -391,7 +391,7 @@ export default function Carrers() {
                                 <p>Client Satisfaction</p>
                             </li>
                             <li>
-                                <h1>1995+ <span>Year</span></h1>
+                                <h1>2015+ <span>Year</span></h1>
                                 <p>Established On</p>
                             </li>
                             <li>
@@ -407,16 +407,17 @@ export default function Carrers() {
                                 <img src="./assets/imgs/support-icon.svg" alt="Support" />
                                 <h3>Contact Info</h3>
                                 <p>
-                                    +1 455 1482 236 <br/>
-                                    Bluebase@mail.com
+                                8143233244 <br/>
+                                contact@lakshya-soft.com
                                 </p>
                             </div>
                             <div class="contact-office-info contact-info">
                                 <img src="./assets/imgs/map-icon.svg" alt="Map" />
                                 <h3>Visit our office</h3>
-                                <p>16/9, Down Street
-                                    Edinburgh, Scotland
-                                    United Kingdom</p>
+                                <p>LAKSHYA SOFTWARE TECHNOLOGIES
+PRIVATE LIMITED, DNO 1-89/A/7, PLOT NO 7,
+3RD FLOOR, , TRENDZ AXIS, HYDERABAD,
+MADHAPUR, SERILINGAMPALLY, RANGAREDDY,  Telangana, 500081.</p>
                             </div>
 
                             <ul class="contact-social-links">

@@ -131,19 +131,19 @@ export default function Footer() {
         <div class="custom-container">
             <div class="custom-row d-flex align-items-center justify-content-between">
                 <ul class="social-links d-flex align-items-center">
-                    <li><a href="#">
-                        <i class="iconoir-dribbble"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-twitter"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-instagram"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-linkedin"></i>
-                    </a></li>
-                </ul>
+                <a href="https://www.linkedin.com/company/lakshya-software-technologies" target="_blank">
+    <i class="bi bi-linkedin"></i>
+  </a>
+  <a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09" target="_blank">
+  <span class="icon-x">X</span>
+  </a>
+  <a href="https://www.facebook.com/LakshyaSoftware" target="_blank">
+    <i class="bi bi-facebook"></i>
+  </a>
+  <a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2" target="_blank">
+    <i class="bi bi-instagram"></i>
+  </a>
+  </ul>
 
                 <p>&copy; 2024 All rights reserved by Lakshya Software Technologies</p>
             </div>
