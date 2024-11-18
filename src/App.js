@@ -10,7 +10,9 @@ import Crm from './Services/crm';
 import Csd from './Services/csd';
 import Erp from './Services/Erp';
 import Psm from './Services/psm';
+import Sa from './Services/sa';
 import Epm from  './solutions/Epm';
+
 import Hcm from  './solutions/Hcm';
 
 import Banks from './fields/Banks';
@@ -20,7 +22,8 @@ import Industries from './fields/Industries';
 import Logistics from './fields/Logistics';
 import Supermarkets from './fields/Supermarkets';
 
-import { BrowserRouter,Routes,Route} from "react-router-dom"
+
+import {BrowserRouter,Routes,Route} from "react-router-dom"
 import Aboutus from './Aboutus';
 
 function App() {
@@ -44,6 +47,7 @@ function App() {
           <Route path="/psm" element={<Psm />} />
           <Route path="/epm" element={<Epm />} />
           <Route path="/hcm" element={<Hcm/>} />
+          <Route path="/sa" element={<Sa/>} />
           <Route path="/Banks" element={<Banks/>} />
           <Route path="/healthcare" element={<Healthcare/>} />
           <Route path="/hotels" element={<Hotels/>} />
