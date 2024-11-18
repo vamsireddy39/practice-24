@@ -11,7 +11,7 @@ export default function Epm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">Enterprise Performance Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>Enterprise Performance Management (EPM) refers to the processes, methodologies, and tools used by organizations to monitor, analyze, and manage their overall performance and strategic objectives. EPM integrates financial and operational data, enabling organizations to make informed decisions and align resources with business goals.</p>
@@ -88,7 +88,7 @@ export default function Epm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Customized Software Development
+                        <h1 class="section-title">Key Stages in Enterprise performance management
                             </h1>
                     </div>
 

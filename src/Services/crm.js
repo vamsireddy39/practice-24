@@ -10,7 +10,7 @@ export default function Crm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">CRM implementation</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>A Customer Relationship Management (CRM) system is a technology solution designed to manage a company’s interactions with current and potential customers. By centralizing customer data and facilitating efficient communication, CRMs help businesses improve customer relationships, streamline processes, and increase profitability.</p>
@@ -91,7 +91,7 @@ export default function Crm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Customized Software Development
+                        <h1 class="section-title">Key Stages in CRM implementation
                             </h1>
                     </div>
 

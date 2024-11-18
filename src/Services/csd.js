@@ -11,7 +11,7 @@ export default function Csd () {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle"> Customized Software Development</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>Customized software development is an investment that, when done right, results in a powerful, flexible, and scalable solution tailored to the business's unique needs. With a dedicated development approach, custom software can drive operational improvements, enhance customer satisfaction, and support long-term growth.

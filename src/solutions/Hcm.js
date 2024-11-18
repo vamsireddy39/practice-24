@@ -10,7 +10,7 @@ export default function Hcm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">Human capital Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>Human Capital Management (HCM) refers to the comprehensive set of practices and processes that organizations use to manage their workforce effectively. It encompasses various functions related to recruiting, 
@@ -89,7 +89,7 @@ export default function Hcm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Customized Software Development
+                        <h1 class="section-title">Key Stages in Human Capital Management
                             </h1>
                     </div>
 

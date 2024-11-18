@@ -12,7 +12,7 @@ export default function Bpm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">ERP implementation</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>
@@ -91,7 +91,7 @@ export default function Bpm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Customized Software Development
+                        <h1 class="section-title">Key Stages in ERP implementation
                             </h1>
                     </div>
 

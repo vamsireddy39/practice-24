@@ -97,14 +97,14 @@ export default function Footer() {
                             <li><a href="./crm">Crm implementation</a></li>
                             <li><a href="./erp">ERP implementation</a></li>
                             <li><a href="./bpm">Business Process Management</a></li>
-                            <li><a href="service-details.html">Procurement And Supply management</a></li>
+                            <li><a href="./psm">Procurement And Supply management</a></li>
                         </ul>
                     </div>
                     <div class="footer-links">
                         <h3>Solutions</h3>
                         <ul>
-                            <li><a href="service-details.html">Enterprise Performance management</a></li>
-                            <li><a href="service-details.html">Human Capital Management</a></li>
+                            <li><a href="./epm">Enterprise Performance management</a></li>
+                            <li><a href="./hcm">Human Capital Management</a></li>
                             <li><a href="service-details.html">Cloud Things</a></li>
                             <li><a href="service-details.html">Crm Solutions</a></li>
                         
