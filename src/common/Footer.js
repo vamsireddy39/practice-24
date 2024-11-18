@@ -96,19 +96,26 @@ export default function Footer() {
       
       
       <div class="col-lg-3 col-md-6 mb-4">
-        <h3>Contact Info</h3>
+        <h3>Location</h3>
         <div class="mb-3">
-          <h4>Location</h4>
-          <p>
-            <a href="tel:+1-455-1482-236">+1-455-1482-236</a> <br/>
-            <a href="tel:+1-938-740-75556">+1-938-740-7555</a>
+          
+          
+      
+        <p>
+        
+            <a href="tel:+1-455-1482-236">India</a>: +1-455-1482-236 <br/>
+            <a href="tel:+91-938-740-7555">US</a>: +91-938-740-7555 <br/>
+            <a href="tel:+44-20-7946-0958">UK</a>: +44-20-7946-0958 <br/>
+            <a href="tel:+971-4-456-7890">Dubai</a>: +971-4-456-7890
           </p>
+            
+        
         </div>
         <div>
           <h4 >Mail</h4>
           <p>
-            <a href="mailto:bluebase@mail.com">bluebase@mail.com</a> <br/>
-            <a href="mailto:mandrodio@mail.com">mandrodio@mail.com</a>
+            <a href="mailto:bluebase@mail.com">contact@lakshya-soft.com</a> <br/>
+            
           </p>
         </div>
       </div>

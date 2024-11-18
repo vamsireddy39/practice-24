@@ -77,7 +77,7 @@ export default function Contact() {
             <div class="contact-experience">
                 <ul>
                     <li>
-                        <h1>22+ <span>Years</span></h1>
+                        <h1>9+ <span>Years</span></h1>
                         <p>Field Experience </p>
                     </li>
                     <li>
@@ -89,7 +89,7 @@ export default function Contact() {
                         <p>Client Satisfaction</p>
                     </li>
                     <li>
-                        <h1>1995+ <span>Year</span></h1>
+                        <h1>2015+ <span>Year</span></h1>
                         <p>Established On</p>
                     </li>
                     <li>
@@ -105,7 +105,7 @@ export default function Contact() {
                         <img src="./assets/imgs/support-icon.svg" alt="Support" />
                         <h3>Contact Info</h3>
                         <p>
-                            +1 455 1482 236 <br></br> contact@lakshya-soft.com
+                        8143233244<br></br> contact@lakshya-soft.com
                         </p>
                     </div>
                     <div class="contact-office-info contact-info">

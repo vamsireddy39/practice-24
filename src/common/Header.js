@@ -349,10 +349,10 @@ export default function Header() {
           <div class="header-right">
             <div class="header-contact-info d-flex align-items-center">
               <div class="phone-number">
-                <a href="tel:+1-938-740-7555">
+                <a href="tel:8143233244">
                   Call Us
                   <i class="iconoir-arrow-up-right"></i>
-                </a> +1-938-740-7555
+                </a> 8143233244
               </div>
               <a href="./contact" class="theme-btn">Contact Us</a>
             </div>
