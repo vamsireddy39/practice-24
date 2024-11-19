@@ -11,9 +11,7 @@ export default function Footer() {
         <div class="custom-container">
             <div class="custom-row align-items-end justify-content-between">
                 <div class="left-content">
-                    <a href="index.html" class="logo">
-                        <img src="./assets/imgs/lst.png" className='lakshyalogo' alt="Logo" />
-                    </a>
+                  
                     <p>We provide the expertise and support to <br></br> propel your business forward.</p>
                     <form action="assets/mail/subscribe.php" method="POST" class="subscribe-form">
                         <div class="subscribe-box d-flex">
@@ -45,7 +43,7 @@ export default function Footer() {
 
                 </div>
 
-                <div class="right-content">
+                <div class="right-content pb-5">
                     <div class="right-content-inner">
                         <h2>Let’s get started on something great</h2>
                         <p>Our team of IT experts looks forward to meeting with you <br></br> and providing valuable insights tailored to your business.</p>
@@ -105,11 +103,13 @@ export default function Footer() {
           
       
         <p>
-        
-            <a href="tel:+1-455-1482-236">India</a>: +1-455-1482-236 <br/>
-            <a href="tel:+91-938-740-7555">US</a>: +91-938-740-7555 <br/>
-            <a href="tel:+44-20-7946-0958">UK</a>: +44-20-7946-0958 <br/>
-            <a href="tel:+971-4-456-7890">Dubai</a>: +971-4-456-7890
+        <ul class="list-unstyled">
+        <li><Link to="/india">India</Link></li>
+        <li> <Link to="/usa">USA</Link></li>
+        <li><Link to="/uk">UK</Link></li>
+        <li> <Link to="/dubai">Dubai</Link></li>
+          
+          </ul>
           </p>
             
         
