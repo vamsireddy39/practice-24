@@ -34,7 +34,7 @@ const Home = () => {
                       <img src="./assets/imgs/icon1.svg" alt="Icon" />
 
                       <div class="experience-content d-flex align-items-center">
-                        <h1>+8</h1>
+                        <h1>+9</h1>
                         <p>
                           Years
                           <span>Experience</span>
@@ -55,7 +55,7 @@ const Home = () => {
                       </div>
                       <p>
                         Meet
-                        <span>Our Experts</span>
+                        <span>&nbsp;Our Experts</span>
                       </p>
                     </div>
                   </a>
@@ -74,7 +74,7 @@ const Home = () => {
                         <i class="las la-star"></i>
                       </div>
                       <p>
-                        3245
+                        45
                         <span>Reviews</span>
                       </p>
                     </div>
@@ -307,11 +307,11 @@ const Home = () => {
                         </li>
                         <li class="nav-item">
                             <button class="nav-link" id="web_designing-tab" data-bs-toggle="tab" href="#web_designing"
-                             role="tab" aria-controls="web_designing" aria-selected="false">Internet Of things</button>
+                             role="tab" aria-controls="web_designing" aria-selected="false">App Development</button>
                         </li>
                         <li class="nav-item">
                             <button class="nav-link" id="it_support-tab" data-bs-toggle="tab" href="#it_support"
-                             role="tab" aria-controls="it_support" aria-selected="false">cloud services</button>
+                             role="tab" aria-controls="it_support" aria-selected="false">Cloud Services</button>
                         </li>
                     </ul>
                     <div class="tab-content case-studio-tab-content">
@@ -376,7 +376,7 @@ const Home = () => {
                                         <img src="./assets/imgs/case-studio-5.jpg" alt="Case Studio" />
                                     </div>
                                     <div class="case-studio-img-card simple-shadow">
-                                        <a href="#" class="case-studio-cat">cloud services</a>
+                                        <a href="#" class="case-studio-cat">Cloud Services</a>
                                         <img src="./assets/imgs/case-studio-6.jpg" alt="Case Studio" />
                                     </div>
                                 </div>
@@ -409,10 +409,9 @@ const Home = () => {
                                 <div class="right">
                                     <div class="case-studio-contents service-card card-h">
                                         <img src="./assets/imgs/service-icon-4.svg" alt="ICON" />
-                                        <h3>Internet of Things</h3>
-                                        <p>Lakshya Software offers comprehensive Internet of Things (IoT) Solutions,
-                                           helping businesses seamlessly connect, monitor, and manage devices for enhanced automation and operational efficiency. Our services include IoT device integration, real-time data collection, and cloud-based analytics, providing actionable insights for industries 
-                                          such as healthcare, smart cities, manufacturing, and logistics.</p>
+                                        <h3>App Development</h3>
+                                        <p>Lakshya Software Technologies is a dynamic IT solutions provider specializing in innovative website and mobile app development. We empower businesses with cutting-edge technology, delivering responsive designs, user-friendly interfaces, and feature-rich applications. Our expertise lies in crafting tailored digital solutions that align with your vision, ensuring
+                                            seamless functionality and exceptional performance to drive your success in the digital era.</p>
                                         <a href="#" class="theme-btn">
                                             <i class="iconoir-arrow-up-right"></i>
                                         </a>
@@ -435,7 +434,7 @@ const Home = () => {
                                 <div class="right">
                                     <div class="case-studio-contents service-card card-h">
                                         <img src="./assets/imgs/service-icon-5.svg" alt="ICON" />
-                                        <h3>cloud sevices</h3>
+                                        <h3>Cloud Services</h3>
                                         <p>
                                         Lakshya Software offers comprehensive Cloud Services, including seamless cloud migration,
                                          infrastructure management, and cloud-native application development.

@@ -14,7 +14,7 @@ export default function Sa() {
         <div class="custom-container">
             <div class="hero-portfolio-body">
                 <div class="hero-section-content text-center">
-                    <h5 class="section-subtitle">Procurement and Supply Management</h5>
+                    <h5 class="section-subtitle">System Assurance</h5>
                     <h1 class="section-title fade-in">Your Partner in Comprehensive System Assurance Services</h1>
                     <p>At Lakshya Software Technologies, we are proud to be at the forefront of delivering end-to-end
                          System Assurance solutions to the Rail industry and beyond. Our expertise in systems engineering 
@@ -23,6 +23,40 @@ export default function Sa() {
                         that cater to the unique requirements of complex infrastructure projects.</p>
                 </div>
             </div>
+        </div>
+    </div>
+</section>
+<section class="feature3-area feature3-style-2">
+    
+    <div class="custom-container">
+        <div class="feature3-body">
+            <div class="section-header">
+                <h5 class="section-subtitle">core services</h5>
+                <h1 class="section-title">Design Engineering Services
+                    </h1>
+            </div>
+
+            <div class="feature3-lists">
+                <div class="feature-box">
+                    <i class="icon-box las la-check"></i>
+                    <h3>Feasibility Studies & Conceptual Design</h3>
+                    <p>Independent oversight to verify the design and construction meet project specifications
+                         and quality standards.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="icon-box las la-check"></i>
+                    <h3>Detail Design Consultancy</h3>
+                    <p>Expert safety audits and assessments to certify systems meet all safety standards and regulations.</p>
+                </div>
+              
+               
+           
+             
+              
+             
+               
+            </div>
+            
         </div>
     </div>
 </section>
@@ -89,12 +123,12 @@ export default function Sa() {
 
 
 
-<section class="feature3-area feature3-style-2">
+<section class="feature3-area feature3-style-2 ">
     
     <div class="custom-container">
         <div class="feature3-body">
             <div class="section-header">
-                <h5 class="section-subtitle">FEATURES</h5>
+                <h5 class="section-subtitle">core services</h5>
                 <h1 class="section-title">System Assurance Consultancy: 
                     </h1>
             </div>
@@ -154,7 +188,7 @@ export default function Sa() {
     <div class="custom-container">
         <div class="feature3-body">
             <div class="section-header">
-                <h5 class="section-subtitle">FEATURES</h5>
+                <h5 class="section-subtitle">core services</h5>
                 <h1 class="section-title">Specialised Independent Consultancy Services
                     </h1>
             </div>
@@ -215,7 +249,7 @@ export default function Sa() {
     <div class="custom-container">
         <div class="feature3-body">
             <div class="section-header">
-                <h5 class="section-subtitle">FEATURES</h5>
+                <h5 class="section-subtitle">core services</h5>
                 <h1 class="section-title">Technical Management and other specialised Consultancy services: 
                     </h1>
             </div>

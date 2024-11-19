@@ -12,6 +12,8 @@ import Erp from './Services/Erp';
 import Psm from './Services/psm';
 import Sa from './Services/sa';
 import Epm from  './solutions/Epm';
+import As from  './solutions/As';
+import Es from  './solutions/Es';
 
 import Hcm from  './solutions/Hcm';
 
@@ -32,7 +34,9 @@ function App() {
         <Routes>
         <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/contact" element={<Contact us/>} />
+          <Route path="/as" element={<As/>} />
+          <Route path="/es" element={<Es/>} />
           
           <Route path="/carrers" element={<Carrers />} />
           <Route path="/aboutus" element={<Aboutus />} />

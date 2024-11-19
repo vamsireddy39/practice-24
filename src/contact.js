@@ -34,8 +34,10 @@ export default function Contact() {
                         <div class="input-row">
                             <div class="input-group phone-number">
                                 <select class="number-prefix">
+                                <option value="in">IN</option>
                                     <option value="uk">UK</option>
                                     <option value="us">US</option>
+                                   
                                 </select>
                                 <label for="phone_number">Phone Number</label>
                                 <input id="phone_number" type="text" name="phone_number" placeholder="Your Number" />
@@ -81,7 +83,7 @@ export default function Contact() {
                         <p>Field Experience </p>
                     </li>
                     <li>
-                        <h1>950+ <span>Projects</span></h1>
+                        <h1>350+ <span>Projects</span></h1>
                         <p>Done Around World </p>
                     </li>
                     <li>
@@ -89,7 +91,7 @@ export default function Contact() {
                         <p>Client Satisfaction</p>
                     </li>
                     <li>
-                        <h1>2015+ <span>Year</span></h1>
+                        <h1>2015<span>Year</span></h1>
                         <p>Established On</p>
                     </li>
                     <li>
@@ -105,7 +107,7 @@ export default function Contact() {
                         <img src="./assets/imgs/support-icon.svg" alt="Support" />
                         <h3>Contact Info</h3>
                         <p>
-                        8143233244<br></br> contact@lakshya-soft.com
+                        +91-8143233244<br></br> contact@lakshya-soft.com
                         </p>
                     </div>
                     <div class="contact-office-info contact-info">

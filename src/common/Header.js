@@ -1,5 +1,6 @@
 import React from 'react'
 import './Header.css'
+import {Link} from "react-router-dom"
 
 export default function Header() {
   return (
@@ -19,8 +20,8 @@ export default function Header() {
           </div>
           <div class="right">
             <p>
-              Level up your business with 
-              <a href="about.html" data-word="SYNCK." id="dataWord">LAKSHYA.</a>
+              Level up your business with <nbsp></nbsp>
+              <a href="about.html" data-word="SOFT" id="dataWord">LAKSHYA.<nbsp></nbsp></a>
             </p>
           </div>
         </div>
@@ -63,10 +64,13 @@ export default function Header() {
                   </ul>
                 </li> */}
                 <li>
-                  <a href="./home">Home</a>
+                  
+                <Link to="/">Home</Link>
+                
                 </li>
                 <li>
-                  <a href="./aboutus">About us</a>
+              
+        <Link to="/contact">Contact</Link>
                 </li>
                 {/* <li class="mega-menu-item">
                   <a href="company.html">About us</a>
@@ -151,7 +155,8 @@ export default function Header() {
                   </div>
                 </li> */}
                 <li class="mega-menu-item">
-                  <a href="#" class="non-clickable">Services</a>
+                <Link to="#" onClick={(e) => e.preventDefault()}>Services</Link>
+
                   <span class="dropdown-menu-item-icon">
                     <i class="las la-angle-down"></i>
                   </span>
@@ -207,12 +212,13 @@ export default function Header() {
                               <div class="mega-menu-link">
                                 <h3>Services</h3>
                                 <ul>
-                                  <li><a href="./csd">Customized software development</a></li>
-                                  <li><a href="./crm">CRM implementation</a></li>
-                                  <li><a href="./erp">ERP implementation</a></li>
-                                  <li><a href="./bpm">Business Process Management</a></li>
-                                  <li><a href="./psm">Procurement and supply management</a></li>
-                                  <li><a href="./sa">System Assurance</a></li>
+                                  <li><Link to="/bpm">Business Process Management</Link></li>
+                                  <li><Link to="/sa">System Assurance</Link></li>
+                                  <li><Link to="/crm">CRM implementation</Link></li>
+                                  <li><Link to="/csd">Customized software Development</Link></li>
+                                  <li><Link to="/erp">ERP implementation</Link></li>
+                                  <li><Link to="/psm">Procurement Supply Management </Link></li>
+                                  
                                   
                                 </ul>
                               </div>
@@ -246,7 +252,8 @@ export default function Header() {
                   
                  
                 <li class="mega-menu-item">
-                  <a href="#" classname="non-clickable">Solutions</a>
+                <Link to="#" onClick={(e) => e.preventDefault()}>Solutions</Link>
+
                   
                    <span class="dropdown-menu-item-icon">
                     <i class="las la-angle-down"></i>
@@ -303,12 +310,13 @@ export default function Header() {
                               <div class="mega-menu-link">
                                 <h3>Solutions</h3>
                                 <ul>
-                                  <li><a href="./epm">Enterprise Performance Management</a></li>
-                                  <li><a href="./hcm">Human Capital Management</a></li>
-                                  <li><a href="service-details.html">IT Support</a></li>
-                                  <li><a href="service-details.html">E-Commerce</a></li>
-                                  <li><a href="service-details.html">Cloud Things</a></li>
-                                  <li><a href="service-details.html">CRM Solutions</a></li>
+                                <li><Link to="/es">Embedded Solutions</Link></li>
+                                <li><Link to="/as">Automotive & Smart Solutions</Link></li>
+                                <li><Link to="/epm">Enterprise Process Management</Link></li>
+                                  <li><Link to="/hcm">Human capital Management</Link></li>
+                                  
+                                 
+                              
                                 </ul>
                               </div>
                               
@@ -340,7 +348,7 @@ export default function Header() {
                   </div>
                 </li> 
                 <li>
-                  <a href="./carrers">Carrers</a>
+                <Link to="/carrers">Carrers</Link>
                 </li>
                
               </ul>
@@ -354,7 +362,8 @@ export default function Header() {
                   <i class="iconoir-arrow-up-right"></i>
                 </a> 8143233244
               </div>
-              <a href="./contact" class="theme-btn">Contact Us</a>
+              <Link to="/contact" class="theme-btn">Contact us</Link>
+
             </div>
           </div>
         </div>

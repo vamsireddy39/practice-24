@@ -1,5 +1,6 @@
 import React from 'react'
 import './Footer.css'
+import {Link} from "react-router-dom"
 
 export default function Footer() {
   return (
@@ -48,9 +49,8 @@ export default function Footer() {
                     <div class="right-content-inner">
                         <h2>Let’s get started on something great</h2>
                         <p>Our team of IT experts looks forward to meeting with you <br></br> and providing valuable insights tailored to your business.</p>
-                        <a href="./contact" class="theme-btn">Get an appointment now</a>
-
-                       
+                        <li> <Link to="/contact"  class="theme-btn">Get an appointment now</Link></li>
+                                              
                     </div>
                 </div>
             </div>
@@ -63,12 +63,12 @@ export default function Footer() {
       <div class="col-lg-3 col-md-6 mb-4">
         <h3>Services</h3>
         <ul class="list-unstyled">
-          <li><a href="./csd">Customized Software Development</a></li>
-          <li><a href="./crm">CRM Implementation</a></li>
-          <li><a href="./erp">ERP Implementation</a></li>
-          <li><a href="./bpm">Business Process Management</a></li>
-          <li><a href="./psm">Procurement and Supply Management</a></li>
-          <li><a href="./sa">System Assurance</a></li>
+        <li><Link to="/bpm">Business Process Management</Link></li>
+                                  <li><Link to="/crm">CRM implementation</Link></li>
+                                  <li><Link to="/csd">Customized software Development</Link></li>
+                                  <li><Link to="/erp">ERP implementation</Link></li>
+                                  <li><Link to="/psm">Procurement Supply Management </Link></li>
+                                  <li><Link to="/sa">Software Assurance</Link></li>
         </ul>
       </div>
       
@@ -76,10 +76,12 @@ export default function Footer() {
       <div class="col-lg-3 col-md-6 mb-4">
         <h3>Solutions</h3>
         <ul class="list-unstyled">
-          <li><a href="./epm">Enterprise Performance Management</a></li>
-          <li><a href="./hcm">Human Capital Management</a></li>
-          <li><a href="service-details.html">Cloud Things</a></li>
-          <li><a href="service-details.html">CRM Solutions</a></li>
+        <li><Link to="/es">Embedded Solutions</Link></li>
+        <li><Link to="/as">Automative & Smart Solutions </Link></li>
+        <li><Link to="/epm">Enterprise Performance Management</Link></li>
+         <li><Link to="/hcm">Human Capital Management</Link></li>
+                                 
+                               
           
         </ul>
       </div>
@@ -88,9 +90,10 @@ export default function Footer() {
       <div class="col-lg-3 col-md-6 mb-4">
         <h3>Company</h3>
         <ul class="list-unstyled">
-          <li><a href="./aboutus">About Us</a></li>
-          <li><a href="./carrers">Careers</a></li>
-          <li><a href="./contact">Contact Us</a></li>
+        <li>
+          <Link to="/aboutus">About Us</Link></li>
+                                  <li><Link to="/carrers">Carrers</Link></li>
+                                 <li> <Link to="/contact">Contact us</Link></li>
         </ul>
       </div>
       

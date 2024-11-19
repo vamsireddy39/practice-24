@@ -1,6 +1,7 @@
 import React from 'react'
 import Layout from './Layout'
 import './carrers.css'
+import {Link}from "react-router-dom"
 
 export default function Carrers() {
   return (
@@ -16,7 +17,7 @@ export default function Carrers() {
                             <h1 class="section-title fade-in">You have great opportunities</h1>
                             <p>If you are a talented and ambitious individual looking to make a mark in your career,
                                 we invite you to explore our career opportunities.</p>
-                            <a href="./contact" class="theme-btn">Book an appointment now</a>
+                               <Link to="/contact" class="theme-btn">Book an appointment</Link>
                         </div>
                     </div>
                 </div>
