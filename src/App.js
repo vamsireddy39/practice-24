@@ -21,18 +21,14 @@ import Hotels from './fields/Hotels';
 import Industries from './fields/Industries';
 import Logistics from './fields/Logistics';
 import Supermarkets from './fields/Supermarkets';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
-
-import {BrowserRouter,Routes,Route} from "react-router-dom"
 import Aboutus from './Aboutus';
 
 function App() {
   return (
     <div>
-      <BrowserRouter>
-     
-
-        {/* Define Routes here */}
+      <Router>
         <Routes>
         <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
@@ -57,7 +53,7 @@ function App() {
          
         </Routes>
     
-    </BrowserRouter>
+    </Router>
 </div>
     
        
