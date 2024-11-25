@@ -16,8 +16,8 @@ export default function Erp() {
                             <h5 class="section-subtitle">Procurement and Supply Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Procurement and supply management is a critical function in organizations that focuses on acquiring goods and services efficiently and effectively. It encompasses various processes, from identifying needs to managing supplier relationships and ensuring
-                                 that purchased goods and services align with organizational goals.</p>
+                            <p>Lakshya offers comprehensive solutions for Procurement and Supply Chain Management (SCM) designed
+                                 to optimize efficiency, reduce costs, and enhance operational performance.</p>
                         </div>
                     </div>
                 </div>
@@ -99,41 +99,29 @@ export default function Erp() {
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Procurement</h3>
+                            <p>Our Procurement solutions streamline the purchasing process, from supplier identification to contract negotiation and procurement execution. With advanced sourcing capabilities and supplier management tools, we enable organizations to source quality goods and services at competitive prices, ensuring timely delivery 
+                                and compliance with procurement policies and regulations. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Supply Chain Management</h3>
+                            <p>Our SCM solutions provide end-to-end visibility and control over the entire supply chain, from raw material sourcing to product delivery. By leveraging advanced analytics and forecasting algorithms, we help organizations optimize inventory levels, minimize lead times, and improve demand forecasting accuracy, 
+                                enabling them to respond quickly to market changes and customer demands.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>Supplier Collaboration</h3>
+                            <p>Effective collaboration with suppliers is crucial for driving innovation, reducing costs, and mitigating supply chain risks. Our solutions facilitate seamless communication and collaboration with suppliers, enabling organizations to share information, track performance, and resolve issues in real time, fostering stronger relationships and driving mutual success.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
+                            <h3>Performance Monitoring</h3>
+                            <p>Monitoring and measuring supply chain performance is essential for identifying areas for improvement and driving continuous optimization. Our solutions provide actionable insights into key performance metrics, such as on-time delivery, inventory turnover, and supplier performance, enabling organizations to identify trends, detect anomalies,
+                                 and make data-driven decisions to enhance supply chain efficiency and effectiveness.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                     
+                       
                     </div>
                 </div>
             </div>
