@@ -2,6 +2,7 @@
 import './App.css';
 import Header from './common/Header';
 import Home from './Home';
+import About from './Aboutus'
 import Footer from './common/Footer';
 import Contact from './contact';
 import Carrers from './Carrers';
@@ -9,6 +10,8 @@ import Bpm from './Services/bpm';
 import Crm from './Services/crm';
 import Csd from './Services/csd';
 import Erp from './Services/Erp';
+import Cs from './Services/Cs';
+
 import Psm from './Services/psm';
 import Sa from './Services/sa';
 import Epm from  './solutions/Epm';
@@ -16,7 +19,6 @@ import As from  './solutions/As';
 import Es from  './solutions/Es';
 
 import Hcm from  './solutions/Hcm';
-
 import Banks from './fields/Banks';
 import Healthcare from './fields/Healthcare';
 import Hotels from './fields/Hotels';
@@ -34,10 +36,12 @@ function App() {
         <Routes>
         <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
+          <Route path="/aboutus" element={<Aboutus />} />
           <Route path="/contact" element={<Contact us/>} />
           <Route path="/as" element={<As/>} />
           <Route path="/es" element={<Es/>} />
-          
+      
+          <Route path="/cs" element={<Cs />}/>
           <Route path="/carrers" element={<Carrers />} />
           <Route path="/aboutus" element={<Aboutus />} />
           <Route path="/bpm" element={<Bpm />} />

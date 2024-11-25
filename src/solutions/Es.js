@@ -14,9 +14,10 @@ export default function Es() {
             <div class="hero-portfolio-body">
                 <div class="hero-section-content text-center">
                     <h5 class="section-subtitle">Embedded Solutions</h5>
-                    <h1 class="section-title fade-in">Your Partner in Comprehensive System Assurance Services</h1>
-                    <p>Lakshya Software Technologies offers advanced embedded solutions that cater to diverse industry needs. Our expertise lies in developing reliable, high-performance embedded systems tailored for applications in IoT, automation, healthcare, automotive, and more. We deliver end-to-end services, from hardware integration to
-                         firmware development, ensuring seamless functionality and precision. </p>
+                    <h1 class="section-title fade-in">Embedded Solutions </h1>
+                    <p>Our embedded solutions address every layer of development, from hardware design to 
+                        software integration, ensuring cohesive performance across diverse platforms. With an emphasis on flexibility and scalability, we provide tailored solutions that align with client objectives,
+                         helping them achieve superior functionality and efficiency in their systems. </p>
                 </div>
             </div>
         </div>
@@ -36,16 +37,16 @@ export default function Es() {
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>VLSI Engineering & Silicon Design</h3>
-                    <p>From Concept to Silicon with Seamless Integration
-                    We specialize in designing chips from initial specifications to final silicon production, leveraging advanced CAD tools and deep expertise for 
-                    seamless integration and collaboration across the entire VLSI lifecycle.</p>
+                    <p>We take pride in delivering end-to-end solutions for VLSI engineering, guiding every step 
+                        of the process from initial specifications to final silicon production. Utilizing advanced 
+                        CAD tools and leveraging our technical expertise, we ensure seamless collaboration across the VLSI lifecycle. Our chip designs are optimized for performance, reliability, and integration,
+                         catering to the most demanding requirements in the semiconductor industry.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>System Design Engineering</h3>
-                    <p>Innovating End-to-End Electronic Systems with Precision and Certification
-                    We provide complete electronic system design services, from visionary architectural planning to rigorous certification processes, ensuring innovation and precision 
-                    for success in any system design project.</p>
+                    <p>We excel in crafting complete electronic system designs, starting from visionary architectural planning to rigorous certification processes. By combining innovative methodologies and a commitment to compliance, we deliver solutions that 
+                        drive success across varied applications while adhering to stringent quality standards.</p>
                 </div>
               
                

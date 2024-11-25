@@ -14,7 +14,7 @@ export default function Epm() {
                             <h5 class="section-subtitle">Enterprise Performance Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Enterprise Performance Management (EPM) refers to the processes, methodologies, and tools used by organizations to monitor, analyze, and manage their overall performance and strategic objectives. EPM integrates financial and operational data, enabling organizations to make informed decisions and align resources with business goals.</p>
+                            <p>At Lakshya, we offer a comprehensive suite of Enterprise Performance Management (EPM) solutions designed to elevate your organization's financial health, risk management practices, and profitability optimization strategies.</p>
                         </div>
                     </div>
                 </div>
@@ -95,41 +95,27 @@ export default function Epm() {
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Financial Planning and Analysis</h3>
+                            <p>Our EPM solution provides advanced forecasting capabilities and intuitive dashboards to empower you in anticipating market trends, optimizing budgets, and making informed decisions that drive profitability. From revenue projections to expense tracking, our solution offers real-time insights into your financial performance, 
+                                enabling you to adapt quickly to changing business conditions. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Risk Management</h3>
+                            <p>In today's dynamic business landscape, effective risk management is 
+                                crucial for sustainable growth. Our EPM solution offers real-time monitoring,
+                                 scenario analysis, and automated alerts to help you identify, assess, and mitigate
+                                  risks proactively. Whether it's regulatory compliance, cybersecurity threats, or 
+                                  market fluctuations, our solution safeguards your organization's reputation and
+                                   financial stability.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>Profitability Optimization</h3>
+                            <p>Maximizing profitability and operational efficiency is key to staying competitive. Our EPM solution leverages advanced analytics and optimization algorithms to uncover hidden opportunities, reduce costs, optimize pricing strategies, and enhance revenue streams. From supply chain optimization to product portfolio management, our solution empowers you to make data-driven decisions that drive bottom-line results,
+                                 giving you a competitive edge in your industry.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                        
                     </div>
                 </div>
             </div>

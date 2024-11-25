@@ -68,13 +68,15 @@ export default function Header() {
                 <Link to="/">Home</Link>
                 
                 </li>
-                <li>
+                {/* <li>
               
         <Link to="/contact">Contact</Link>
-                </li>
-                {/* <li class="mega-menu-item">
-                  <a href="company.html">About us</a>
-                  <span class="dropdown-menu-item-icon">
+                </li> */}
+                <li>
+              
+              <Link to="/aboutus">About us</Link>
+                      </li> 
+                  {/* <span class="dropdown-menu-item-icon">
                     <i class="las la-angle-down"></i>
                   </span>
                   <div class="mega-menu mega-menu-company">
@@ -218,6 +220,10 @@ export default function Header() {
                                   <li><Link to="/csd">Customized software Development</Link></li>
                                   <li><Link to="/erp">ERP implementation</Link></li>
                                   <li><Link to="/psm">Procurement Supply Management </Link></li>
+                                  <li><Link to="/epm">Enterprise Process Management</Link></li>
+                                  <li><Link to="/hcm">Human capital Management</Link></li>
+                                  <li><Link to="/cs">Cloud Services</Link></li>
+                                  
                                   
                                   
                                 </ul>
@@ -310,10 +316,15 @@ export default function Header() {
                               <div class="mega-menu-link">
                                 <h3>Solutions</h3>
                                 <ul>
+                                <li><Link to="/es">VLSI Engineering & Silicon Design</Link></li>
+                                <li><Link to="/es">System Design Engineering</Link></li>
+                                <li><Link to="/es">Automotive & Smart Solutions</Link></li>
+                                <li><Link to="/es">Artificial Intelligence & Advanced Analytics</Link></li>
+                                <li><Link to="/es">System Assurance Consultancy for Complex Infrastructure Projects</Link></li>
+                                <li><Link to="/es">Specialized Independent Consultancy Services</Link></li>
                                 <li><Link to="/es">Embedded Solutions</Link></li>
                                 <li><Link to="/as">Automotive & Smart Solutions</Link></li>
-                                <li><Link to="/epm">Enterprise Process Management</Link></li>
-                                  <li><Link to="/hcm">Human capital Management</Link></li>
+                                
                                   
                                  
                               

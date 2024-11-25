@@ -16,9 +16,9 @@ export default function Bpm() {
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
                             <p>
-                            ERP (Enterprise Resource Planning) implementation is a major project that integrates 
-                            core business processes into a centralized system to streamline operations, 
-                            improve efficiency, and provide real-time data visibility across departments.</p>
+                            As a leading provider of ERP solutions, we offer a comprehensive suite of
+                             services designed to address the diverse needs of modern businesses. From selection and implementation to customization and support, we partner with our clients to deliver tailored ERP solutions that streamline operations, optimize processes, and unlock new opportunities for success. With a focus on industry-leading platforms such as SAP, Oracle, and Microsoft Dynamics, we empower organizations to harness the full potential of ERP technology to achieve their 
+                            trategic objectives and drive sustainable growth.</p>
                         </div>
                     </div>
                 </div>
@@ -98,41 +98,25 @@ export default function Bpm() {
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Custom ERP Development:</h3>
+                            <p>Tailor-made solutions for companies with unique business processes and regulatory requirements. Our custom ERP development services ensure your system perfectly aligns with your organization's needs, 
+                                enhancing productivity and compliance. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Platform-Based ERP Development:</h3>
+                            <p>Harness the power of out-of-the-box functionality with our platform-based ERP development services. We identify areas where off-the-shelf ERP systems fall short of your requirements and customize only those aspects, minimizing your investment while maximizing functionality. With Lakshya, you'll get a solution that meets your needs without 
+                                breaking the bank.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>ERP Selection Consulting:</h3>
+                            <p>Ensure your company's software ecosystem aligns with your strategic goals and processes with Lakshya's ERP selection consulting services. Say goodbye to the buy vs. build dilemma as our experienced consultants guide you through the decision-making process. Whether you opt for a custom solution or a platform-based one with minimal customization, we consider key factors such as total cost of ownership (TCO), feature set, user experience (UX), customizability, scalability, integration capabilities, security, industry-specific fit, uptime and performance, and tech support availability. With Lakshya, 
+                                you'll make an informed choice that maximizes efficiency and drives business growth.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                        
+                      
+                        
                     </div>
                 </div>
             </div>

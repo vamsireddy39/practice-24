@@ -1,5 +1,6 @@
 import React from 'react'
 import Layout from './Layout'
+import {Link} from "react-router-dom"
 import './Aboutus.css'
 export default function Aboutus() {
   return (
@@ -51,7 +52,7 @@ export default function Aboutus() {
         </section>
 
 
-        <section className="client-area">
+        <section className="client-area mt-0">
           <div>
           <h2 className="section-title1">Our Clients</h2>
           </div>
@@ -137,30 +138,37 @@ export default function Aboutus() {
                             <h1 className="section-title">Create meaningful, relevant solutions</h1>
                             <p>Contact us today to begin your journey!</p>
                         </div>
-                        <a href='./Contact' className="theme-btn">Contact Us</a>
+                        <Link to="/contact" class="theme-btn">contact us </Link>
                     </div>
+                    
 
-                    <img src ="./assets/imgs/about.jpg" width='100px' alt="About" />
-                    <div className='row'>
-                        <div className='col-lg-4'>
-                            <h3>WHO WE ARE</h3>
-                            <p style={{ color: '#1C1C1CCC' }}>We are a team of many dedicated, collaborative and professional workaholic people. 
-                                We have clear thinking, restless creative passion,
-                                 and the technical know-how which are the solid ground to create top-notch solutions.</p>
+                     <img src ="./assets/imgs/about.jpg" width='100px' alt="About" /> 
+                     <div className='row'>
+                        <div className='col-lg-6'>
+                            <h3>OUR MISSION</h3>
+                            <p style={{ color: '#1C1C1CCC' }}>Our mission is to empower businesses through cutting-edge 
+                                technology solutions that drive growth, innovation, and success. We are committed to delivering exceptional value to our clients by providing customized, scalable, and reliable 
+                                solutions that meet their unique business needs and exceed their expectations.</p>
                         </div>
-                        <div className='col-lg-4'>
-                            <h3>WHAT WE DO</h3>
-                            <p style={{ color: '#1C1C1CCC' }}>We deliver specialised services for clients in every industry, all over the world.
-                                 Our extensive experience allow us to adapt regional customs and preferences,
-                                 meanwhile help clients to solve the most complex problems.</p>
+                        <div className='col-lg-6'>
+                        <h3>OUR INTEGRITY</h3>
+                            <p style={{ color: '#1C1C1CCC' }}>Integrity is the bedrock of Lakshya We prioritize honesty, transparency, and ethical conduct in all our interactions. Our commitment to integrity guides our decisions, actions, and relationships with clients, partners, and employees. With Lakshya, you can trust that we will always operate with integrity, accountability, and dedication.</p>
                         </div>
-                        <div className='col-lg-4'>
-                            <h3>WHY WE DO IT</h3>
-                            <p style={{ color: '#1C1C1CCC' }}>We are willing to make the hard choices necessary to achieve the best outcome. 
-                                This focus allows to explore essential perspectives that solve your problems. Simple but timeless. 
-                                We mark difference through our approach but deliver relevant and meaningful solutions.</p>
                         </div>
-                    </div>
+                        <div className='row mt-5'>
+                        <div className='col-lg-6'>
+                            <h3>OUR APPROACH</h3>
+                            <p style={{ color: '#1C1C1CCC' }}>We believe in taking a collaborative and customer-centric approach to every project. We work closely with our clients to understand their business objectives, challenges, and requirements, allowing us to develop customized solutions that address their specific needs and deliver measurable results. By leveraging industry best practices, cutting-edge technologies, and a commitment to excellence, we ensure that our clients
+                                achieve success and stay ahead in today's competitive landscape.</p>
+                        </div>
+                    
+                     
+                        <div className='col-lg-6'>
+                            <h3>OUR EXPERTISE </h3>
+                            <p style={{ color: '#1C1C1CCC' }}>We specialize in SAP, Oracle, Salesforce, and customized app development, offering a comprehensive range of services tailored to meet the diverse needs of modern businesses. Whether you're looking to streamline your business processes, optimize your IT infrastructure, or enhance customer engagement, our team of 
+                                experienced professionals has the expertise and resources to help you achieve your goals.</p>
+                        </div>
+                        </div> 
                     {/* <div className="hero-service-about-body">
                         <p>Our team is a collective force of top talents, pros, experts, and visionaries from diverse fields. With a passion for excellence, our professionals bring a wealth of experience and knowledge to every project. At Slack, we are committed to delivering nothing short of excellence. From concept to implementation, we maintain the highest standards of quality and craftsmanship, leaving no room for compromise.</p>
                         <ul>
@@ -252,9 +260,12 @@ export default function Aboutus() {
                     </div>
 
                     <div className="content-box">
-                        <h1>Adding Values</h1>
-                <p>Lakshya has built a valuable space among the customers heart over the time. We are proud to say that “Lakshya is a customer oriented company”. Lakshya invests time in two ways one in recruiting a right talent and second to execute the product.
-                With a mere start with 5 employees and 4 clients now Lakshya stands in the domestic and international market with over 80+ and counting employees as our fulltime in house stakeholders and over 240+ and counting employees at various client locations on our roles.</p>
+                        <h1>OUR VALUES</h1>
+                <p>We uphold the highest standards of integrity, honesty, and ethics in all our
+                     interactions and dealings. Innovation: We foster a culture of innovation, 
+                     creativity, and continuous improvement to drive excellence and stay ahead of the curve. 
+                     Customer Focus: We are dedicated to understanding our clients' needs and delivering value-driven solutions that exceed their expectations. Collaboration: We believe in the power of collaboration and teamwork, both internally and with our clients, to achieve shared goals and success. Excellence: We are committed to delivering excellence in everything we do, from project delivery to customer service,
+                     to ensure the highest levels of quality and satisfaction.</p>
                        
                     </div>
                 </div>

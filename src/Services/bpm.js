@@ -90,48 +90,42 @@ export default function Bpm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Business Process Management
+                        <h1 class="section-title">Key aspects of our BPM services with a focus on SAP include:
                             </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Process Design and Modeling</h3>
+                            <p>Our team of experienced BPM consultants works closely with your organization to understand your business processes, identify areas for improvement,
+                                and design optimized process models using SAP tools and methodologies. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Implementation and Integration</h3>
+                            <p>We assist in the seamless implementation and integration of SAP BPM solutions into your existing IT infrastructure, ensuring compatibility, 
+                                scalability, and minimal disruption to your operations.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>Automation and Orchestration</h3>
+                            <p>Utilizing SAP's advanced automation capabilities, we automate repetitive tasks, streamline workflows, and orchestrate complex processes to improve efficiency,
+                                 reduce manual intervention, and accelerate time-to-market.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
+                            <h3>Monitoring and Optimization</h3>
+                            <p>We provide ongoing monitoring and optimization services to continuously fine-tune your BPM solutions, identify bottlenecks, and implement enhancements
+                                 to ensure optimal performance and alignment with your evolving business needs.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
+                            <h3>Training and Support: </h3>
+                            <p>Our comprehensive training and support programs empower your team to effectively leverage SAP BPM solutions, maximize productivity, 
+                                and drive user adoption across your organization.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                     
                     </div>
                 </div>
             </div>

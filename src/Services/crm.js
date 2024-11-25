@@ -13,7 +13,8 @@ export default function Crm() {
                             <h5 class="section-subtitle">CRM implementation</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>A Customer Relationship Management (CRM) system is a technology solution designed to manage a company’s interactions with current and potential customers. By centralizing customer data and facilitating efficient communication, CRMs help businesses improve customer relationships, streamline processes, and increase profitability.</p>
+                            <p>At Lakshya, we recognize the significance of leveraging powerful CRM solutions like Salesforce to bolster 
+                                customer relationships and drive business growth.</p>
                         </div>
                     </div>
                 </div>
@@ -98,41 +99,28 @@ export default function Crm() {
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Salesforce for B2B</h3>
+                            <p>Streamline your B2B interactions effortlessly with Salesforce's customizable CRM systems. Our expertly crafted solutions cater specifically to the complexities of B2B engagements, facilitating seamless communication and efficient access to crucial contacts. With automated workflows and comprehensive tracking capabilities, navigate through vendor partnerships, reseller networks, and affiliate collaborations with ease, 
+                                ensuring a streamlined operational experience across diverse markets.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Salesforce for B2C</h3>
+                            <p>Maximize sales opportunities and elevate customer experiences with Salesforce's robust B2C CRM software. Track every lead, personalize interactions, and optimize marketing strategies to boost sales value and enhance customer retention. Our solution provides unparalleled visibility into your sales pipeline, empowering you to drive more leads and maximize revenue generation 
+                                through strategic engagement and targeted marketing efforts.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>Operational Excellence</h3>
+                            <p>Drive operational excellence by leveraging Salesforce to identify and address areas for improvement in your marketing and sales management practices. Whether it's refining existing processes or implementing new strategies, our team equips you with the tools and expertise needed to seamlessly integrate Salesforce into your ecosystem, optimizing
+                                 operational efficiency and driving business success.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
+                            <h3>Organizational Enablement</h3>
+                            <p>Elevate your organization's IT maturity and foster Salesforce adoption across departments with our comprehensive organizational enablement services. From creating user guides to conducting tailored training sessions, we empower your team to maximize the benefits of Salesforce investment. Additionally, our dedicated CRM ambassador team provides ongoing support and assistance, ensuring a smooth transition and long-term success with Salesforce implementation.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                       
                     </div>
                 </div>
             </div>

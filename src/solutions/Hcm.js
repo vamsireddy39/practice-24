@@ -13,8 +13,8 @@ export default function Hcm() {
                             <h5 class="section-subtitle">Human capital Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Human Capital Management (HCM) refers to the comprehensive set of practices and processes that organizations use to manage their workforce effectively. It encompasses various functions related to recruiting, 
-                                hiring, training, developing, and retaining employees.</p>
+                            <p>At Lakshya, we offer a comprehensive suite of Human Capital Management (HCM) solutions designed to optimize your organization's talent acquisition,
+                                 performance management, and employee engagement practices.</p>
                         </div>
                     </div>
                 </div>
@@ -96,41 +96,23 @@ export default function Hcm() {
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirement Analysis and Planning</h3>
-                            <p>This stage involves gathering and analyzing the client’s specific needs, defining objectives,
-                                 and outlining project requirements. Clear and precise documentation
-                                 is created to guide development and ensure alignment with the client’s vision. </p>
+                            <h3>Talent Acquisition</h3>
+                            <p>Our HCM solution simplifies the recruitment process, enabling you to attract, engage, and hire top talent quickly and efficiently. From candidate sourcing to onboarding, our system streamlines the entire recruitment lifecycle, while AI-powered analytics help identify the best candidates for your organization. Whether you're hiring for a single role or managing a large-scale recruitment drive, 
+                                our solution helps you build a high-performing team that drives business success. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Design and Prototyping</h3>
-                            <p>Designers create wireframes and mockups to visualize the interface, user experience, and functionalities of the software. This phase often includes prototyping to provide a working model for
-                                 feedback and adjustments before full-scale development.</p>
+                            <h3>Performance Management</h3>
+                            <p>Transform performance management into a strategic asset with our HCM solution. Set goals, provide feedback, and develop employees to their full potential using our goal-setting tools, performance evaluations, and 360-degree feedback mechanisms. Personalized learning plans and development resources facilitate employee growth and success,
+                                 empowering you to nurture talent and drive organizational excellence.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Development and Coding</h3>
-                            <p>The development team builds the software based on the requirements and design specifications. This stage includes backend and frontend development, integration of necessary features,
-                                 and ensuring alignment with business processes.</p>
+                            <h3>EMPLOYEE ENGAGEMENT</h3>
+                            <p>Foster a culture of collaboration, innovation, and employee engagement with our HCM solution. Our social recognition platform encourages peer-to-peer recognition and appreciation, while pulse surveys and feedback mechanisms provide valuable insights into employee sentiment and morale. Whether you're promoting teamwork, celebrating achievements, or soliciting feedback, our solution helps you create a positive work environment where employees feel valued, empowered, 
+                                and inspired to excel.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Testing and Quality Assurance</h3>
-                            <p>Rigorous testing is conducted to identify and fix bugs, ensure compatibility, and optimize performance. Quality assurance checks ensure that the software meets functional and non-functional requirements and works as 
-                                intended across all devices and environments.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Deployment and Integration</h3>
-                            <p>The finalized software is deployed into the client’s operational environment and integrated with existing systems as needed. 
-                                This may also include user training to facilitate a smooth transition.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Ongoing Support and Maintenance</h3>
-                            <p>Custom software typically comes with continued support and maintenance,
-                                 ensuring it remains functional, secure, and up-to-date as business needs evolve.</p>
-                        </div>
+                       
                     </div>
                 </div>
             </div>

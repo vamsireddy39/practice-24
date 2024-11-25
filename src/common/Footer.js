@@ -67,6 +67,9 @@ export default function Footer() {
                                   <li><Link to="/erp">ERP implementation</Link></li>
                                   <li><Link to="/psm">Procurement Supply Management </Link></li>
                                   <li><Link to="/sa">Software Assurance</Link></li>
+                                  <li><Link to="/epm">Enterprise performance management</Link></li>
+                                  <li><Link to="/hcm">Human capital management</Link></li>
+                                  <li><Link to="/cs">Cloud solutions</Link></li>
         </ul>
       </div>
       

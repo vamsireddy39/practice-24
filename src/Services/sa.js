@@ -16,11 +16,9 @@ export default function Sa() {
                 <div class="hero-section-content text-center">
                     <h5 class="section-subtitle">System Assurance</h5>
                     <h1 class="section-title fade-in">Your Partner in Comprehensive System Assurance Services</h1>
-                    <p>At Lakshya Software Technologies, we are proud to be at the forefront of delivering end-to-end
-                         System Assurance solutions to the Rail industry and beyond. Our expertise in systems engineering 
-                         for railway industry is one of our core consultancy services. With a steadfast commitment to
-                          quality, safety, and innovation, we provide specialized services
-                        that cater to the unique requirements of complex infrastructure projects.</p>
+                    <p>Lakshya Software Technologies has carved a niche in system assurance consultancy, particularly 
+                        for complex infrastructure projects such as railways. Our services are designed to address the unique challenges of large-scale
+                        projects by prioritizing safety, quality, and operational efficiency.</p>
                 </div>
             </div>
         </div>
@@ -137,46 +135,45 @@ export default function Sa() {
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Reliability, Availability, Maintainability & Safety (RAMS)</h3>
-                    <p>Comprehensive analysis and planning to ensure systems meet operational and performance goals for safe, 
-                        reliable, high-quality service and lower operating and maintenance costs </p>
+                    <p>Comprehensive planning and analysis to achieve operational efficiency, cost optimization, and safety assurance. </p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Software Assurance</h3>
-                    <p>Validation and verification of software systems for functionality, safety,
-                        and compliance with industry standards like EN 50128.</p>
+                    <p>Validating software systems for functionality, compliance, and reliability
+                        in alignment with EN 50128 standards.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Cybersecurity </h3>
-                    <p>Expert guidance to protect critical systems from cyber threats and ensure compliance with standards like IEC 62443.</p>
+                    <p>Ensuring robust system protection against cyber threats with compliance to IEC 62443.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Requirement & Configuration Management (RM/CM)</h3>
-                    <p>Rigorous management of requirements and configurations throughout the system
-                         lifecycle to ensure consistency, traceability, and compliance.</p>
+                    <p>Rigorous management practices that maintain traceability and consistency across the system
+                         lifecycle.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Electromagnetic Compatibility/Interference (EMC/EMI)</h3>
-                    <p>Ensuring that systems and equipment operate without electromagnetic interference, in compliance with global standards.</p>
+                    <p>Adherence to global standards to prevent electromagnetic interference and ensure seamless system
+                         functionality.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Earthing & Bonding (E&B)</h3>
-                    <p>Advanced solutions for earthing and bonding to enhance electrical safety and minimize risks.</p>
+                    <p>Providing advanced solutions to enhance electrical safety and minimize risks in infrastructure.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Human Factor Management/Ergonomics Study (HFM)</h3>
-                    <p>Designing systems with a focus on user interaction, reducing errors, and improving safety and operational efficiency.</p>
+                    <p> Incorporating user-centric designs that enhance interaction, minimize errors, and improve operational safety.</p>
                 </div>
                 <div class="feature-box">
                     <i class="icon-box las la-check"></i>
                     <h3>Fire Life Safety (FLS)</h3>
-                    <p>Comprehensive strategies to mitigate fire risks and ensure safety in
-                         compliance with regulatory requirements.</p>
+                    <p>Developing and implementing fire risk mitigation strategies that align with regulatory requirements and promote safety.</p>
                 </div>
                
             </div>
