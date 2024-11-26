@@ -11,9 +11,11 @@ import Crm from './Services/crm';
 import Csd from './Services/csd';
 import Erp from './Services/Erp';
 import Cs from './Services/Cs';
+import Ai from './Services/Ai';
 
 import Psm from './Services/psm';
 import Sa from './Services/sa';
+import Iot from './Services/Iot';
 import Epm from  './solutions/Epm';
 import As from  './solutions/As';
 import Es from  './solutions/Es';
@@ -44,6 +46,7 @@ function App() {
           <Route path="/cs" element={<Cs />}/>
           <Route path="/carrers" element={<Carrers />} />
           <Route path="/aboutus" element={<Aboutus />} />
+          <Route path="/ai" element={<Ai />} />
           <Route path="/bpm" element={<Bpm />} />
           <Route path="/crm" element={<Crm />} />
           <Route path="/csd" element={< Csd />} />
@@ -52,6 +55,7 @@ function App() {
           <Route path="/epm" element={<Epm />} />
           <Route path="/hcm" element={<Hcm/>} />
           <Route path="/sa" element={<Sa/>} />
+          <Route path="/iot" element={<Iot/>} />
           <Route path="/Banks" element={<Banks/>} />
           <Route path="/healthcare" element={<Healthcare/>} />
           <Route path="/hotels" element={<Hotels/>} />

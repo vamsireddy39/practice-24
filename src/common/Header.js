@@ -212,8 +212,8 @@ export default function Header() {
 
                             <div class="mega-menu-links d-flex">
                               <div class="mega-menu-link">
-                                <h3>Services</h3>
-                                <ul>
+                                <h3 className='servicesheading'>Services</h3>
+                                <ul className='list-container'>
                                   <li><Link to="/bpm">Business Process Management</Link></li>
                                   <li><Link to="/sa">System Assurance</Link></li>
                                   <li><Link to="/crm">CRM implementation</Link></li>
@@ -223,6 +223,8 @@ export default function Header() {
                                   <li><Link to="/epm">Enterprise Process Management</Link></li>
                                   <li><Link to="/hcm">Human capital Management</Link></li>
                                   <li><Link to="/cs">Cloud Services</Link></li>
+                                  <li><Link to="/iot">Internet Of Things</Link></li>
+                                  <li><Link to="/ai">Artificial intelligence & Machine Learning</Link></li>
                                   
                                   
                                   
@@ -276,8 +278,8 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Brainstroming</a></h2>
-                                  <p>Ideas</p>
+                                  <h2><a href="how-we-do-single.html">Idea</a></h2>
+                                  <p>Exploration</p>
                                 </div>
                               </div>
                               <div class="mega-menu-service-card">
@@ -287,7 +289,7 @@ export default function Header() {
                                 </span>
                                 <div class="content">
                                   <h2><a href="how-we-do-single.html">Product</a></h2>
-                                  <p>Design</p>
+                                  <p>Styling</p>
                                 </div>
                               </div>
                               <div class="mega-menu-service-card">
@@ -297,7 +299,7 @@ export default function Header() {
                                 </span>
                                 <div class="content">
                                   <h2><a href="how-we-do-single.html">SEO</a></h2>
-                                  <p>Optimization</p>
+                                  <p>Performance</p>
                                 </div>
                               </div>
                               <div class="mega-menu-service-card">
@@ -314,7 +316,7 @@ export default function Header() {
 
                             <div class="mega-menu-links d-flex">
                               <div class="mega-menu-link">
-                                <h3>Solutions</h3>
+                                <h3 className='solutionsheading'>Solutions</h3>
                                 <ul>
                                 <li><Link to="/es">VLSI Engineering & Silicon Design</Link></li>
                                 <li><Link to="/es">System Design Engineering</Link></li>

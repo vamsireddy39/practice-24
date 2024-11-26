@@ -89,7 +89,7 @@ export default function Cs() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Key Stages in Human Capital Management
+                        <h1 class="section-title">Key Stages in Cloud Services
                             </h1>
                     </div>
 
