@@ -143,8 +143,46 @@ MADHAPUR, SERILINGAMPALLY, RANGAREDDY,  Telangana, 500081.</p>
                     </ul>
                 </div>
             </div>
-        </div>
-    </div>
+            </div>
+            </div>
+            <section>
+            <div class="row lettersize justify-content-around mt-5 ">
+            <div class="col-lg-3 bgcolor text-center">
+                        <img src="./assets/imgs/map-icon.svg" alt="Map" />
+                        <h3>Visit our office</h3>
+                        <p class="text-center">USA Office:<br/>
+Lakshya Software Technologies LLC.<br/>
+39111 6 mile rd, Ste 503, Livonia, MI 48152
+
+connectusa@lakshya-soft.com</p>
+                    </div>
+                    <div class="col-lg-3 bgcolor text-center">
+                        <img src="./assets/imgs/map-icon.svg" alt="Map" />
+                        <h3>Visit our office</h3>
+                        <p >UAE Office:<br/>
+Lakshya Software Technologies
+79A Street
+Villa no : 12
+Al Satwa - Dubai
+
+connectuae@lakshya-soft.com
++975 0563976434</p>
+                    </div>
+                    <div class="col-lg-3 bgcolor text-center">
+                        <img src="./assets/imgs/map-icon.svg" alt="Map" />
+                        <h3>Visit our office</h3>
+                        <p >UAE Office:<br/>
+Lakshya Software Technologies
+79A Street
+Villa no : 12
+Al Satwa - Dubai
+
+connectuae@lakshya-soft.com
++975 0563976434</p>
+                    </div>
+                    </div>
+            </section>
+   
     
 </section>
 </Layout>

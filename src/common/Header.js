@@ -174,7 +174,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Brainstroming</a></h2>
+                                  <h2><Link to="/brainstorming">Brainstorming</Link></h2>
                                   <p>Ideas</p>
                                 </div>
                               </div>
@@ -184,7 +184,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Product</a></h2>
+                                  <h2><Link to="/product">Product</Link></h2>
                                   <p>Design</p>
                                 </div>
                               </div>
@@ -194,7 +194,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">SEO</a></h2>
+                                  <h2><Link to="/seo">SEO</Link></h2>
                                   <p>Optimization</p>
                                 </div>
                               </div>
@@ -204,7 +204,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Front-End</a></h2>
+                                  <h2><Link to="/frontend">Frontend</Link></h2>
                                   <p>Development</p>
                                 </div>
                               </div>

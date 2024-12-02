@@ -16,6 +16,10 @@ import Ai from './Services/Ai';
 import Psm from './Services/psm';
 import Sa from './Services/sa';
 import Iot from './Services/Iot';
+import brainstorming from './Services/Brainstorming'
+import frontend from './Services/Frontend';
+import seo from './Services/Seo';
+import product from './Services/Product';
 import Epm from  './solutions/Epm';
 import As from  './solutions/As';
 import Es from  './solutions/Es';
@@ -30,6 +34,10 @@ import Supermarkets from './fields/Supermarkets';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
 import Aboutus from './Aboutus';
+import Brainstorming from './Services/Brainstorming';
+import Seo  from './Services/Seo';
+import Frontend from './Services/Frontend';
+import Product from './Services/Product';
 
 function App() {
   return (
@@ -62,6 +70,10 @@ function App() {
           <Route path="/industries" element={<Industries/>} />
           <Route path="/logistics" element={<Logistics/>} />
           <Route path="/supermarkets" element={<Supermarkets/>} />
+          <Route path="/brainstorming" element={<Brainstorming/>} />
+          <Route path="/seo" element={<Seo/>} />
+          <Route path="/frontend" element={<Frontend/>} />
+          <Route path="/product" element={<Product/>} />
          
         </Routes>
     
