@@ -210,7 +210,7 @@ export default function Header() {
                               </div>
                             </div>
 
-                            <div class="mega-menu-links d-flex">
+                            <div class="mega-menu-links ">
                               <div class="mega-menu-link">
                                 <h3 className='servicesheading'>Services</h3>
                                 <ul className='list-container'>
@@ -278,7 +278,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Idea</a></h2>
+                                  <h2><Link to="/brainstorming">Idea</Link></h2>
                                   <p>Exploration</p>
                                 </div>
                               </div>
@@ -288,7 +288,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Product</a></h2>
+                                  <h2><Link to="/product">Frontend</Link></h2>
                                   <p>Styling</p>
                                 </div>
                               </div>
@@ -298,7 +298,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">SEO</a></h2>
+                                  <h2><Link to="/seo">SEO</Link></h2>
                                   <p>Performance</p>
                                 </div>
                               </div>
@@ -308,7 +308,7 @@ export default function Header() {
                                     alt="Service" />
                                 </span>
                                 <div class="content">
-                                  <h2><a href="how-we-do-single.html">Front-End</a></h2>
+                                  <h2><Link to="/frontend">Frontend</Link></h2>
                                   <p>Development</p>
                                 </div>
                               </div>

@@ -36,4 +36,7 @@
   .solutionsheading{
     margin-left:35px;
   }
+  .list-container li{
+    line-height: 1px;
+  }
   
