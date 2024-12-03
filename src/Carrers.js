@@ -1,9 +1,13 @@
-import React from 'react'
+import React, { useEffect } from 'react';
 import Layout from './Layout'
 import './carrers.css'
 import {Link}from "react-router-dom"
 
 export default function Carrers() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return (
   <Layout>
     <div className='content1'>

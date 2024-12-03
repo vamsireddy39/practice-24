@@ -156,6 +156,219 @@ export default function Header() {
                     </div>
                   </div>
                 </li> */}
+                {/* <li class="mega-menu-item">
+                <Link to="#" onClick={(e) => e.preventDefault()}>Services</Link>
+
+                  <span class="dropdown-menu-item-icon">
+                    <i class="las la-angle-down"></i>
+                  </span>
+                  <div class="mega-menu">
+                    <div class="mega-menu-inner">
+                      <div class="custom-container d-flex">
+                        <div class="left">
+                          <div class="mega-menu-link-wrap d-flex align-items-start justify-content-between">
+                            <div class="mega-menu-service-cards align-items-start">
+                              <div class="mega-menu-service-card ">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-1.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/brainstorming">Brainstorming</Link></h2>
+                                  <p>Ideas</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-4.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/product">Product</Link></h2>
+                                  <p>Design</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-2.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/seo">SEO</Link></h2>
+                                  <p>Optimization</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-3.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/frontend">Frontend</Link></h2>
+                                  <p>Development</p>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="mega-menu-links ">
+                              <div class="mega-menu-link">
+                                <h3 className='servicesheading'>Services</h3>
+                                <ul className='list-container'>
+                                  <li><Link to="/bpm">Business Process Management</Link></li>
+                                  <li><Link to="/sa">System Assurance</Link></li>
+                                  <li><Link to="/crm">CRM implementation</Link></li>
+                                  <li><Link to="/csd">Customized software Development</Link></li>
+                                  <li><Link to="/erp">ERP implementation</Link></li>
+                                  <li><Link to="/psm">Procurement Supply Management </Link></li>
+                                  <li><Link to="/epm">Enterprise Process Management</Link></li>
+                                  <li><Link to="/hcm">Human capital Management</Link></li>
+                                  <li><Link to="/cs">Cloud Services</Link></li>
+                                  <li><Link to="/iot">Internet Of Things</Link></li>
+                                  <li><Link to="/ai">Artificial intelligence & Machine Learning</Link></li>
+                                  
+                                  
+                                  
+                                </ul>
+                              </div>
+                              
+                            </div>
+                          </div>
+
+                          <div class="mega-meu-footer d-flex align-items-center justify-content-between w-full">
+                            <ul class="mega-menu-social d-flex align-items-center">
+                              <li><a href="https://www.facebook.com/LakshyaSoftware"><i class="iconoir-facebook"></i></a></li>
+                              <li><a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09"><i class="iconoir-twitter"></i></a></li>
+                              <li><a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2"><i class="iconoir-instagram"></i></a></li>
+                              <li><a href="https://www.linkedin.com/company/lakshya-software-technologies/"><i class="iconoir-linkedin"></i></a></li>
+                            </ul>
+
+                            <p>Looking for new career? <a href="career.html">We're hiring</a></p>
+                          </div>
+                        </div>
+                        <div class="right">
+                          <div class="mega-menu-ads">
+                            <img src="./assets/imgs/ipad.jpg" alt="iPad" />
+                            <h2>Our product hits</h2>
+                            <p>Our new best IT product of the <br></br>year 2023.</p>
+                            <a href="case-studie-single.html">View more</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li> */}
+                  
+                 
+                <li class="mega-menu-item">
+                <Link to="#" onClick={(e) => e.preventDefault()}>Solutions</Link>
+
+                  
+                   <span class="dropdown-menu-item-icon">
+                    <i class="las la-angle-down"></i>
+                  </span>
+                  <div class="mega-menu">
+                    <div class="mega-menu-inner">
+                      <div class="custom-container d-flex">
+                        <div class="left">
+                          <div class="mega-menu-link-wrap d-flex align-items-start justify-content-between">
+                            <div class="mega-menu-service-cards align-items-start">
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-1.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/brainstorming">Idea</Link></h2>
+                                  <p>Exploration</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-4.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/product">Frontend</Link></h2>
+                                  <p>Styling</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-2.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/seo">SEO</Link></h2>
+                                  <p>Performance</p>
+                                </div>
+                              </div>
+                              <div class="mega-menu-service-card">
+                                <span class="icon">
+                                  <img src="./assets/imgs/hwd-icon-3.svg"
+                                    alt="Service" />
+                                </span>
+                                <div class="content">
+                                  <h2><Link to="/frontend">Frontend</Link></h2>
+                                  <p>Development</p>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="mega-menu-links d-flex">
+                              <div class="mega-menu-link">
+                                <h3 className='solutionsheading'>Solutions</h3>
+                                <ul>
+                                
+                                
+                                <li><Link to="/es">Embedded Solutions</Link></li>
+                                <li><Link to="/as">Automotive & Smart Solutions</Link></li>
+                                <li><Link to="/artificial">Artificial Intelligence & Advanced Analytics</Link></li>
+                                <li><Link to="/system">System Assurance Consultancy for Complex Infrastructure Projects</Link></li>
+                              
+                                
+                                
+                                
+                                  
+                                 
+                              
+                                </ul>
+                              </div>
+                              
+                            </div>
+                          </div>
+                          <li class="mega-menu-item">
+                <Link to="#" onClick={(e) => e.preventDefault()}>Services</Link>
+
+                  <span class="dropdown-menu-item-icon">
+                    <i class="las la-angle-down"></i>
+                  </span>
+                
+                </li>
+
+                          <div class="mega-meu-footer d-flex align-items-center justify-content-between w-full">
+                            <ul class="mega-menu-social d-flex align-items-center">
+                            <li><a href="https://www.facebook.com/LakshyaSoftware"><i class="iconoir-facebook"></i></a></li>
+                              <li><a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09"><i class="iconoir-twitter"></i></a></li>
+                              <li><a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2"><i class="iconoir-instagram"></i></a></li>
+                              <li><a href="https://www.linkedin.com/company/lakshya-software-technologies/"><i class="iconoir-linkedin"></i></a></li>
+                            </ul>
+
+
+                            <p>Looking for new career? <a href="career.html">We're hiring</a></p>
+                          </div>
+                        </div>
+                        <div class="right">
+                          <div class="mega-menu-ads">
+                            <img src="./assets/imgs/ipad.jpg" alt="iPad" />
+                            <h2>Our product hits</h2>
+                            <p>Our new best IT product of the <br></br>year 2023.</p>
+                            <a href="case-studie-single.html">View more</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li> 
                 <li class="mega-menu-item">
                 <Link to="#" onClick={(e) => e.preventDefault()}>Services</Link>
 
@@ -257,109 +470,6 @@ export default function Header() {
                     </div>
                   </div>
                 </li>
-                  
-                 
-                <li class="mega-menu-item">
-                <Link to="#" onClick={(e) => e.preventDefault()}>Solutions</Link>
-
-                  
-                   <span class="dropdown-menu-item-icon">
-                    <i class="las la-angle-down"></i>
-                  </span>
-                  <div class="mega-menu">
-                    <div class="mega-menu-inner">
-                      <div class="custom-container d-flex">
-                        <div class="left">
-                          <div class="mega-menu-link-wrap d-flex align-items-start justify-content-between">
-                            <div class="mega-menu-service-cards align-items-start">
-                              <div class="mega-menu-service-card">
-                                <span class="icon">
-                                  <img src="./assets/imgs/hwd-icon-1.svg"
-                                    alt="Service" />
-                                </span>
-                                <div class="content">
-                                  <h2><Link to="/brainstorming">Idea</Link></h2>
-                                  <p>Exploration</p>
-                                </div>
-                              </div>
-                              <div class="mega-menu-service-card">
-                                <span class="icon">
-                                  <img src="./assets/imgs/hwd-icon-4.svg"
-                                    alt="Service" />
-                                </span>
-                                <div class="content">
-                                  <h2><Link to="/product">Frontend</Link></h2>
-                                  <p>Styling</p>
-                                </div>
-                              </div>
-                              <div class="mega-menu-service-card">
-                                <span class="icon">
-                                  <img src="./assets/imgs/hwd-icon-2.svg"
-                                    alt="Service" />
-                                </span>
-                                <div class="content">
-                                  <h2><Link to="/seo">SEO</Link></h2>
-                                  <p>Performance</p>
-                                </div>
-                              </div>
-                              <div class="mega-menu-service-card">
-                                <span class="icon">
-                                  <img src="./assets/imgs/hwd-icon-3.svg"
-                                    alt="Service" />
-                                </span>
-                                <div class="content">
-                                  <h2><Link to="/frontend">Frontend</Link></h2>
-                                  <p>Development</p>
-                                </div>
-                              </div>
-                            </div>
-
-                            <div class="mega-menu-links d-flex">
-                              <div class="mega-menu-link">
-                                <h3 className='solutionsheading'>Solutions</h3>
-                                <ul>
-                                <li><Link to="/es">VLSI Engineering & Silicon Design</Link></li>
-                                <li><Link to="/es">System Design Engineering</Link></li>
-                                <li><Link to="/es">Automotive & Smart Solutions</Link></li>
-                                <li><Link to="/es">Artificial Intelligence & Advanced Analytics</Link></li>
-                                <li><Link to="/es">System Assurance Consultancy for Complex Infrastructure Projects</Link></li>
-                                <li><Link to="/es">Specialized Independent Consultancy Services</Link></li>
-                                <li><Link to="/es">Embedded Solutions</Link></li>
-                                <li><Link to="/as">Automotive & Smart Solutions</Link></li>
-                                
-                                  
-                                 
-                              
-                                </ul>
-                              </div>
-                              
-                            </div>
-                          </div>
-
-                          <div class="mega-meu-footer d-flex align-items-center justify-content-between w-full">
-                            <ul class="mega-menu-social d-flex align-items-center">
-                            <li><a href="https://www.facebook.com/LakshyaSoftware"><i class="iconoir-facebook"></i></a></li>
-                              <li><a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09"><i class="iconoir-twitter"></i></a></li>
-                              <li><a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2"><i class="iconoir-instagram"></i></a></li>
-                              <li><a href="https://www.linkedin.com/company/lakshya-software-technologies/"><i class="iconoir-linkedin"></i></a></li>
-                            </ul>
-
-
-                            <p>Looking for new career? <a href="career.html">We're hiring</a></p>
-                          </div>
-                        </div>
-                        <div class="right">
-                          <div class="mega-menu-ads">
-                            <img src="./assets/imgs/ipad.jpg" alt="iPad" />
-                            <h2>Our product hits</h2>
-                            <p>Our new best IT product of the <br></br>year 2023.</p>
-                            <a href="case-studie-single.html">View more</a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </li> 
                 <li>
                 <Link to="/carrers">Carrers</Link>
                 </li>

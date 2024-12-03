@@ -20,9 +20,12 @@ import brainstorming from './Services/Brainstorming'
 import frontend from './Services/Frontend';
 import seo from './Services/Seo';
 import product from './Services/Product';
+import psm from './Services/psm';
 import Epm from  './solutions/Epm';
 import As from  './solutions/As';
 import Es from  './solutions/Es';
+import Artificial from  './solutions/Artificial';
+import system from  './solutions/System';
 
 import Hcm from  './solutions/Hcm';
 import Banks from './fields/Banks';
@@ -38,6 +41,7 @@ import Brainstorming from './Services/Brainstorming';
 import Seo  from './Services/Seo';
 import Frontend from './Services/Frontend';
 import Product from './Services/Product';
+import System from './solutions/System';
 
 function App() {
   return (
@@ -74,6 +78,8 @@ function App() {
           <Route path="/seo" element={<Seo/>} />
           <Route path="/frontend" element={<Frontend/>} />
           <Route path="/product" element={<Product/>} />
+          <Route path="/artificial" element={<Artificial/>} />
+          <Route path="/system" element={<System/>} />
          
         </Routes>
     

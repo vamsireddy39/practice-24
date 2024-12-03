@@ -79,8 +79,8 @@ export default function Footer() {
         <ul class="list-unstyled">
         <li><Link to="/es">Embedded Solutions</Link></li>
         <li><Link to="/as">Automative & Smart Solutions </Link></li>
-        <li><Link to="/epm">Enterprise Performance Management</Link></li>
-         <li><Link to="/hcm">Human Capital Management</Link></li>
+        <li><Link to="/artificial">Artificial Intelligence & Advanced Analytics</Link></li>
+         <li><Link to="/system">System Assurance Consultancy for Complex Infrastructure projects</Link></li>
                                  
                                
           

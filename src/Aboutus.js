@@ -1,8 +1,12 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 import Layout from './Layout'
 import {Link} from "react-router-dom"
 import './Aboutus.css'
 export default function Aboutus() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return (
   <Layout>
     <div className='content1'>
