@@ -1,4 +1,6 @@
 import React from 'react'
+import './Footer.css'
+import {Link} from "react-router-dom"
 
 export default function Footer() {
   return (
@@ -9,9 +11,7 @@ export default function Footer() {
         <div class="custom-container">
             <div class="custom-row align-items-end justify-content-between">
                 <div class="left-content">
-                    <a href="index.html" class="logo">
-                        <img src="./assets/imgs/logo-white.svg" alt="Logo" />
-                    </a>
+                  
                     <p>We provide the expertise and support to <br></br> propel your business forward.</p>
                     <form action="assets/mail/subscribe.php" method="POST" class="subscribe-form">
                         <div class="subscribe-box d-flex">
@@ -25,151 +25,133 @@ export default function Footer() {
                             </div>
                         </div>
                     </form>
-                    <div class="footer-clients d-flex align-items-center">
-                        <div class="footer-client-img">
-                            <img src="./assets/imgs/youtube.svg" alt="Youtube" />
-                        </div>
-                        <div class="footer-client-img">
-                            <img src="./assets/imgs/webflow.svg" alt="webflow" />
-                        </div>
-                        <div class="footer-client-img">
-                            <img src="./assets/imgs/upwork.svg" alt="upwork" />
-                        </div>
-                        <div class="footer-client-img">
-                            <img src="./assets/imgs/shopify.svg" alt="shopify" />
-                        </div>
-                    </div>
+                    
+                    <div class="social-icons">
+  <a href="https://www.linkedin.com/company/lakshya-software-technologies" target="_blank">
+    <i class="bi bi-linkedin"></i>
+  </a>
+  <a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09" target="_blank">
+  <span class="icon-x">X</span>
+  </a>
+  <a href="https://www.facebook.com/LakshyaSoftware" target="_blank">
+    <i class="bi bi-facebook"></i>
+  </a>
+  <a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2" target="_blank">
+    <i class="bi bi-instagram"></i>
+  </a>
+</div>
+
                 </div>
 
-                <div class="right-content">
+                <div class="right-content pb-5">
                     <div class="right-content-inner">
                         <h2>Let’s get started on something great</h2>
                         <p>Our team of IT experts looks forward to meeting with you <br></br> and providing valuable insights tailored to your business.</p>
-                        <a href="contact.html" class="theme-btn">Get an appointment now</a>
-
-                        <div class="footer-experience d-flex align-items-center">
-
-                            <div class="footer-experience-item">
-                                <h1>2 <span>Mins</span></h1>
-                                <p>Response Time</p>
-                            </div>
-                            <div class="footer-experience-item">
-                                <h1>99%</h1>
-                                <p>Client Satisfaction</p>
-                            </div>
-                            <div class="footer-experience-item">
-                                <h1>22+ <span>Years</span></h1>
-                                <p>Field Experience</p>
-                            </div>
-
-                        </div>
+                        <li> <Link to="/contact"  class="theme-btn">Get an appointment now</Link></li>
+                                              
                     </div>
                 </div>
             </div>
         </div>
     </div>
+    <div class="footer-bottom  py-4">
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h3>Services</h3>
+        <ul class="list-unstyled">
+        <li><Link to="/bpm">Business Process Management</Link></li>
+                                  <li><Link to="/crm">CRM implementation</Link></li>
+                                  <li><Link to="/csd">Customized software Development</Link></li>
+                                  <li><Link to="/erp">ERP implementation</Link></li>
+                                  <li><Link to="/psm">Procurement Supply Management </Link></li>
+                                  <li><Link to="/sa">Software Assurance</Link></li>
+                                  <li><Link to="/epm">Enterprise performance management</Link></li>
+                                  <li><Link to="/hcm">Human capital management</Link></li>
+                                  <li><Link to="/cs">Cloud solutions</Link></li>
+        </ul>
+      </div>
+      
+      
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h3>Solutions</h3>
+        <ul class="list-unstyled">
+        <li><Link to="/es">Embedded Solutions</Link></li>
+        <li><Link to="/as">Automative & Smart Solutions </Link></li>
+        <li><Link to="/artificial">Artificial Intelligence & Advanced Analytics</Link></li>
+         <li><Link to="/system">System Assurance Consultancy for Complex Infrastructure projects</Link></li>
+                                 
+                               
+          
+        </ul>
+      </div>
+      
 
-    <div class="footer-bottom">
-        <div class="custom-container">
-            <div class="custom-row">
-                <div class="footer-all-links-wrap justify-content-between d-flex">
-                    <div class="footer-links">
-                        <h3>Services</h3>
-                        <ul>
-                            <li><a href="service-details.html">IT Support</a></li>
-                            <li><a href="service-details.html">Web Design</a></li>
-                            <li><a href="service-details.html">Development</a></li>
-                            <li><a href="service-details.html">Cloud Things <span class="new">New</span></a></li>
-                            <li><a href="service-details.html">E-Commerce</a></li>
-                            <li><a href="service-details.html">CRM Solutions</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links">
-                        <h3>Company</h3>
-                        <ul>
-                            <li><a href="blog.html">Blog</a></li>
-                            <li><a href="about.html">About Us</a></li>
-                            <li><a href="partner.html">Partners</a></li>
-                            <li><a href="career.html">Careers</a></li>
-                            <li><a href="event.html">Events</a></li>
-                            <li><a href="team.html">Team</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links">
-                        <h3>Product</h3>
-                        <ul>
-                            <li><a href="case-studie.html">Case Studies </a></li>
-                            <li><a href="pricing.html">Our Pricing</a></li>
-                            <li><a href="feature.html">Features</a></li>
-                            <li><a href="overview.html">Overview</a></li>
-                            <li><a href="new-release.html">New Releases</a></li>
-                            <li><a href="solution.html">Solutions</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links">
-                        <h3>Our Fields</h3>
-                        <ul>
-                            <li><a href="our-field-details.html">Healthcare</a></li>
-                            <li><a href="our-field-details.html">Banks</a></li>
-                            <li><a href="our-field-details.html">Logistics</a></li>
-                            <li><a href="our-field-details.html">Supermarkets</a></li>
-                            <li><a href="our-field-details.html">Industries</a></li>
-                            <li><a href="our-field-details.html">Hotels</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links">
-                        <h3>Legal</h3>
-                        <ul>
-                            <li><a href="#">Licenses</a></li>
-                            <li><a href="#">Settings</a></li>
-                            <li><a href="#">Cookies</a></li>
-                            <li><a href="#">Document</a></li>
-                            <li><a href="#">Terms</a></li>
-                            <li><a href="#">Privacy</a></li>
-                        </ul>
-                    </div>
-
-                </div>
-
-                <div class="footer-contact-info">
-                    <div class="footer-contact-info-item">
-                        <h4>Phone</h4>
-                        <p>
-                            <a href="tel:+1-455-1482-236">+1-455-1482-236</a> <br></br>
-                            <a href="tel:+1-938-740-75556">+1-938-740-7555</a>
-                        </p>
-                    </div>
-                    <div class="footer-contact-info-item">
-                        <h4>Mail</h4>
-                        <p>
-                            <a href="mailto:bluebase@mail.com">bluebase@mail.com</a> <br></br>
-                            <a href="mailto:mandrodio@mail.com">mandrodio@mail.com</a>
-                        </p>
-                    </div>
-                </div>
-            </div>
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h3>Company</h3>
+        <ul class="list-unstyled">
+        <li>
+          <Link to="/aboutus">About Us</Link></li>
+                                  <li><Link to="/carrers">Carrers</Link></li>
+                                 <li> <Link to="/contact">Contact us</Link></li>
+        </ul>
+      </div>
+      
+      
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h3>Location</h3>
+        <div class="mb-3">
+          
+          
+      
+        <p>
+        <ul class="list-unstyled">
+        <li><Link to="/india">India</Link></li>
+        <li> <Link to="/usa">USA</Link></li>
+        <li><Link to="/uk">UK</Link></li>
+        <li> <Link to="/dubai">Dubai</Link></li>
+          
+          </ul>
+          </p>
+            
+        
         </div>
+        <div>
+          <h4 >Mail</h4>
+          <p>
+            <a href="mailto:Lakshya@mail.com">contact@lakshya-soft.com</a> <br/>
+            
+          </p>
+        </div>
+      </div>
     </div>
+  </div>
+</div>
+    
+
+   
+
 
     <div class="copyright-area">
         <div class="custom-container">
             <div class="custom-row d-flex align-items-center justify-content-between">
                 <ul class="social-links d-flex align-items-center">
-                    <li><a href="#">
-                        <i class="iconoir-dribbble"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-twitter"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-instagram"></i>
-                    </a></li>
-                    <li><a href="#">
-                        <i class="iconoir-linkedin"></i>
-                    </a></li>
-                </ul>
+                <a href="https://www.linkedin.com/company/lakshya-software-technologies" target="_blank">
+    <i class="bi bi-linkedin"></i>
+  </a>
+  <a href="https://x.com/LakshyaSoftware?t=U_omGbdaa-M6XiYxEfV24Q&s=09" target="_blank">
+  <span class="icon-x">X</span>
+  </a>
+  <a href="https://www.facebook.com/LakshyaSoftware" target="_blank">
+    <i class="bi bi-facebook"></i>
+  </a>
+  <a href="https://www.instagram.com/lakshyasoftware?igsh=b3B6ZTB2b2k3cHU2" target="_blank">
+    <i class="bi bi-instagram"></i>
+  </a>
+  </ul>
 
-                <p>&copy; 2023 All rights reserved by <a href="https://themeforest.net/user/wordpressriver/portfolio">WordpressRiver</a></p>
+                <p>&copy; 2024 All rights reserved by Lakshya Software Technologies</p>
             </div>
         </div>
     </div>

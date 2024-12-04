@@ -1,10 +1,15 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 
 import Layout from '../Layout';
 
 
-export default function Erp() {
+export default function Psm() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return(
+  
   <Layout>
     <div className='content1'>
 
@@ -13,12 +18,11 @@ export default function Erp() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">Procurement and Supply Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
-                                <br></br>
-                                and maintaining software applications and systems.</p>
+                            <p>Lakshya offers comprehensive solutions for Procurement and Supply Chain Management (SCM) designed
+                                 to optimize efficiency, reduce costs, and enhance operational performance.</p>
                         </div>
                     </div>
                 </div>
@@ -93,43 +97,36 @@ export default function Erp() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in Procurement and Supply Management
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Procurement</h3>
+                            <p>Our Procurement solutions streamline the purchasing process, from supplier identification to contract negotiation and procurement execution. With advanced sourcing capabilities and supplier management tools, we enable organizations to source quality goods and services at competitive prices, ensuring timely delivery 
+                                and compliance with procurement policies and regulations. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Supply Chain Management</h3>
+                            <p>Our SCM solutions provide end-to-end visibility and control over the entire supply chain, from raw material sourcing to product delivery. By leveraging advanced analytics and forecasting algorithms, we help organizations optimize inventory levels, minimize lead times, and improve demand forecasting accuracy, 
+                                enabling them to respond quickly to market changes and customer demands.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Supplier Collaboration</h3>
+                            <p>Effective collaboration with suppliers is crucial for driving innovation, reducing costs, and mitigating supply chain risks. Our solutions facilitate seamless communication and collaboration with suppliers, enabling organizations to share information, track performance, and resolve issues in real time, fostering stronger relationships and driving mutual success.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Performance Monitoring</h3>
+                            <p>Monitoring and measuring supply chain performance is essential for identifying areas for improvement and driving continuous optimization. Our solutions provide actionable insights into key performance metrics, such as on-time delivery, inventory turnover, and supplier performance, enabling organizations to identify trends, detect anomalies,
+                                 and make data-driven decisions to enhance supply chain efficiency and effectiveness.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
+                     
+                       
                     </div>
                 </div>
             </div>
@@ -152,7 +149,7 @@ export default function Erp() {
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
                                     <h1>Platform helped me to increase my sales and revenue
-                                        generated by bluebase technologies</h1>
+                                        generated by Lakshya Software Technologies</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
                                         <img src="./assets/imgs/testimonial-1.jpg" alt="Testimonial"/>
@@ -169,7 +166,7 @@ export default function Erp() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>Bluebase give the best service and top customer
+                                    <h1>Lakshya give the best service and top customer
                                         support. Really like to have more projects with you</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
@@ -187,7 +184,7 @@ export default function Erp() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>We’ve been using bluebase for a few years, It is very 
+                                    <h1>We’ve been using Lakshya for a few years, It is very 
                                         simple and easy to approach team and management</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">

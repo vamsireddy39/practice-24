@@ -1,8 +1,12 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 import Layout from '../Layout';
 
 
 export default function Bpm() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return(
   <Layout>
 
@@ -12,12 +16,13 @@ export default function Bpm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">ERP implementation</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
-                                <br></br>
-                                and maintaining software applications and systems.</p>
+                            <p>
+                            As a leading provider of ERP solutions, we offer a comprehensive suite of
+                             services designed to address the diverse needs of modern businesses. From selection and implementation to customization and support, we partner with our clients to deliver tailored ERP solutions that streamline operations, optimize processes, and unlock new opportunities for success. With a focus on industry-leading platforms such as SAP, Oracle, and Microsoft Dynamics, we empower organizations to harness the full potential of ERP technology to achieve their 
+                            trategic objectives and drive sustainable growth.</p>
                         </div>
                     </div>
                 </div>
@@ -84,55 +89,44 @@ export default function Bpm() {
             </div>
         </section>
 
-
-        
         <section class="feature3-area feature3-style-2">
             
             <div class="custom-container">
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in ERP implementation
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Custom ERP Development:</h3>
+                            <p>Tailor-made solutions for companies with unique business processes and regulatory requirements. Our custom ERP development services ensure your system perfectly aligns with your organization's needs, 
+                                enhancing productivity and compliance. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Platform-Based ERP Development:</h3>
+                            <p>Harness the power of out-of-the-box functionality with our platform-based ERP development services. We identify areas where off-the-shelf ERP systems fall short of your requirements and customize only those aspects, minimizing your investment while maximizing functionality. With Lakshya, you'll get a solution that meets your needs without 
+                                breaking the bank.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>ERP Selection Consulting:</h3>
+                            <p>Ensure your company's software ecosystem aligns with your strategic goals and processes with Lakshya's ERP selection consulting services. Say goodbye to the buy vs. build dilemma as our experienced consultants guide you through the decision-making process. Whether you opt for a custom solution or a platform-based one with minimal customization, we consider key factors such as total cost of ownership (TCO), feature set, user experience (UX), customizability, scalability, integration capabilities, security, industry-specific fit, uptime and performance, and tech support availability. With Lakshya, 
+                                you'll make an informed choice that maximizes efficiency and drives business growth.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
+                        
+                      
+                        
                     </div>
                 </div>
             </div>
         </section>
+        
+        
 
 
 
@@ -151,7 +145,7 @@ export default function Bpm() {
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
                                     <h1>Platform helped me to increase my sales and revenue
-                                        generated by bluebase technologies</h1>
+                                        generated by Lakshya Software Technologies</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
                                         <img src="./assets/imgs/testimonial-1.jpg" alt="Testimonial"/>
@@ -168,7 +162,7 @@ export default function Bpm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>Bluebase give the best service and top customer
+                                    <h1>Lakshya give the best service and top customer
                                         support. Really like to have more projects with you</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
@@ -186,7 +180,7 @@ export default function Bpm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>We’ve been using bluebase for a few years, It is very 
+                                    <h1>We’ve been using Lakshya for a few years, It is very 
                                         simple and easy to approach team and management</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">

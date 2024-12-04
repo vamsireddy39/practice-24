@@ -1,7 +1,11 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 import Layout from '../Layout'
 
 export default function Crm() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return(
  <Layout>
     <div className='content1'>
@@ -10,12 +14,11 @@ export default function Crm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">CRM implementation</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
-                                <br></br>
-                                and maintaining software applications and systems.</p>
+                            <p>At Lakshya, we recognize the significance of leveraging powerful CRM solutions like Salesforce to bolster 
+                                customer relationships and drive business growth.</p>
                         </div>
                     </div>
                 </div>
@@ -39,13 +42,16 @@ export default function Crm() {
                 <div class="about-service7-body d-flex align-items-center">
                     <div class="about-service7-content">
                         <div class="section-header">
-                            <h5 class="section-subtitle">SOFTWARE DEVELOPMENT</h5>
+                            <h5 class="section-subtitle">CRM IMPLEMENTATION</h5>
                             <h1 class="section-title">Engine of progress</h1>
                             <p>Development as stone of innovation.</p>
                         </div>
-                        <p>Software development is the stab process of designing, programming, solids to testing, and maintaining software as the applications and systems. It empowers us to turn ideas</p>
-                        <p>Software developers, often rest referred to as coders or programmers, are sat the creative minds behind the digital innovations we use daily. They possess a unique blend of</p>
-                        <p>Developers write lines of code by state using programming languages such as Python, Java, JavaScript, and C++, </p>
+                        <p>Implementing a Customer Relationship Management (CRM) system transforms how a business manages relationships, enhances efficiency, and promotes growth. To achieve these benefits, a CRM implementation requires
+                            strategic planning, thorough preparation, and ongoing support.</p>
+                        <p>Training is a critical step in promoting CRM adoption. A structured training program tailored to different roles ensures team members can use the CRM effectively. Ongoing support materials, like manuals and video tutorials, 
+                            along with hands-on practice in a test environment, can build user confidence.</p>
+                        <p>A successful CRM implementation aligns with business processes, encourages user adoption, and delivers measurable benefits, such as improved customer satisfaction, 
+                            streamlined operations, and higher productivity.</p>
                     </div>
                     <div class="about-service7-img-box d-flex">
                         <img src="./assets/imgs/service-details-2.jpg" alt="Service Details"/>
@@ -90,43 +96,35 @@ export default function Crm() {
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in CRM implementation
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Salesforce for B2B</h3>
+                            <p>Streamline your B2B interactions effortlessly with Salesforce's customizable CRM systems. Our expertly crafted solutions cater specifically to the complexities of B2B engagements, facilitating seamless communication and efficient access to crucial contacts. With automated workflows and comprehensive tracking capabilities, navigate through vendor partnerships, reseller networks, and affiliate collaborations with ease, 
+                                ensuring a streamlined operational experience across diverse markets.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Salesforce for B2C</h3>
+                            <p>Maximize sales opportunities and elevate customer experiences with Salesforce's robust B2C CRM software. Track every lead, personalize interactions, and optimize marketing strategies to boost sales value and enhance customer retention. Our solution provides unparalleled visibility into your sales pipeline, empowering you to drive more leads and maximize revenue generation 
+                                through strategic engagement and targeted marketing efforts.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Operational Excellence</h3>
+                            <p>Drive operational excellence by leveraging Salesforce to identify and address areas for improvement in your marketing and sales management practices. Whether it's refining existing processes or implementing new strategies, our team equips you with the tools and expertise needed to seamlessly integrate Salesforce into your ecosystem, optimizing
+                                 operational efficiency and driving business success.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
+                            <h3>Organizational Enablement</h3>
+                            <p>Elevate your organization's IT maturity and foster Salesforce adoption across departments with our comprehensive organizational enablement services. From creating user guides to conducting tailored training sessions, we empower your team to maximize the benefits of Salesforce investment. Additionally, our dedicated CRM ambassador team provides ongoing support and assistance, ensuring a smooth transition and long-term success with Salesforce implementation.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
+                       
                     </div>
                 </div>
             </div>
@@ -149,7 +147,7 @@ export default function Crm() {
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
                                     <h1>Platform helped me to increase my sales and revenue
-                                        generated by bluebase technologies</h1>
+                                        generated by Lakshya Software Technologies</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
                                         <img src="./assets/imgs/testimonial-1.jpg" alt="Testimonial"/>
@@ -166,7 +164,7 @@ export default function Crm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>Bluebase give the best service and top customer
+                                    <h1>Lakshya give the best service and top customer
                                         support. Really like to have more projects with you</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
@@ -184,7 +182,7 @@ export default function Crm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>We’ve been using bluebase for a few years, It is very 
+                                    <h1>We’ve been using Lakshya for a few years, It is very 
                                         simple and easy to approach team and management</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">

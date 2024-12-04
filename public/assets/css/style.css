@@ -3172,8 +3172,9 @@ img {
 /* About 3 */
 
 .about-service3-area {
-    background: var(--dark1);
+    background-color:#F3F6FD;
     padding: 120px 0;
+    color: black!important;
 }
 
 .about-service3-area .custom-row {
@@ -3226,7 +3227,7 @@ img {
     align-items: center;
     gap: 16px;
     font-size: 20px;
-    color: rgb(255 255 255 / 80%);
+    
     line-height: 1;
 }
 
@@ -7353,9 +7354,18 @@ img {
     padding-bottom: 67px;
 }
 
-.footer-area .footer-bottom .footer-contact-info {
+.footer-area .footer-bottom {
     border-left: 1px solid rgba(255 255 255 / 20%);
     padding: 0 65px 0 130px;
+}
+.footer-contact-info{
+    padding:10px 30px 0 30px;
+}
+.footer-contact-info{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    margin-top:5px
 }
 
 .footer-area .footer-bottom .footer-contact-info .footer-contact-info-item+.footer-contact-info-item {

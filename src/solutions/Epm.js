@@ -1,8 +1,12 @@
-import React from 'react'
-import Layout from '../Layout'
+import React, { useEffect } from 'react';
+import Layout from '../Layout';
 
 
 export default function Epm() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return (
   <Layout>
     <div  className='content1'>
@@ -11,12 +15,10 @@ export default function Epm() {
                 <div class="custom-container">
                     <div class="hero-portfolio-body">
                         <div class="hero-section-content text-center">
-                            <h5 class="section-subtitle">Development</h5>
+                            <h5 class="section-subtitle">Enterprise Performance Management</h5>
                             <h1 class="section-title fade-in">Development is the pillar of
                                 our company</h1>
-                            <p>Software development is the process of designing, programming, testing,
-                                <br></br>
-                                and maintaining software applications and systems.</p>
+                            <p>At Lakshya, we offer a comprehensive suite of Enterprise Performance Management (EPM) solutions designed to elevate your organization's financial health, risk management practices, and profitability optimization strategies.</p>
                         </div>
                     </div>
                 </div>
@@ -84,50 +86,40 @@ export default function Epm() {
         </section>
 
 
-        
         <section class="feature3-area feature3-style-2">
             
             <div class="custom-container">
                 <div class="feature3-body">
                     <div class="section-header">
                         <h5 class="section-subtitle">FEATURES</h5>
-                        <h1 class="section-title">Boosting your
-                            business using
-                            our team</h1>
+                        <h1 class="section-title">Key Stages in Enterprise performance management
+                            </h1>
                     </div>
 
                     <div class="feature3-lists">
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Requirements Gathering</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end-users, and business analysts 
-                                requirements from stakeholders, </p>
+                            <h3>Financial Planning and Analysis</h3>
+                            <p>Our EPM solution provides advanced forecasting capabilities and intuitive dashboards to empower you in anticipating market trends, optimizing budgets, and making informed decisions that drive profitability. From revenue projections to expense tracking, our solution offers real-time insights into your financial performance, 
+                                enabling you to adapt quickly to changing business conditions. </p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Devops Interoperability</h3>
-                            <p>In today's interconnected world, software often needs to integrate with other systems and platforms. Developing software with interoperability in mind ensures.</p>
+                            <h3>Risk Management</h3>
+                            <p>In today's dynamic business landscape, effective risk management is 
+                                crucial for sustainable growth. Our EPM solution offers real-time monitoring,
+                                 scenario analysis, and automated alerts to help you identify, assess, and mitigate
+                                  risks proactively. Whether it's regulatory compliance, cybersecurity threats, or 
+                                  market fluctuations, our solution safeguards your organization's reputation and
+                                   financial stability.</p>
                         </div>
                         <div class="feature-box">
                             <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
+                            <h3>Profitability Optimization</h3>
+                            <p>Maximizing profitability and operational efficiency is key to staying competitive. Our EPM solution leverages advanced analytics and optimization algorithms to uncover hidden opportunities, reduce costs, optimize pricing strategies, and enhance revenue streams. From supply chain optimization to product portfolio management, our solution empowers you to make data-driven decisions that drive bottom-line results,
+                                 giving you a competitive edge in your industry.</p>
                         </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Data Integration</h3>
-                            <p>Software applications should be designed and developed with scalability in mind. As user bases grow and data increases, the software should be able to handle.</p>
-                        </div>
-                        <div class="feature-box">
-                            <i class="icon-box las la-check"></i>
-                            <h3>Analytics Performance</h3>
-                            <p>The development process starts with gathering and analyzing the requirements from stakeholders, including clients, end and business analysts. As user bases grow and data increases</p>
-                        </div>
+                        
                     </div>
                 </div>
             </div>
@@ -150,7 +142,7 @@ export default function Epm() {
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
                                     <h1>Platform helped me to increase my sales and revenue
-                                        generated by bluebase technologies</h1>
+                                        generated by Lakshya Software Technologies</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
                                         <img src="./assets/imgs/testimonial-1.jpg" alt="Testimonial"/>
@@ -167,7 +159,7 @@ export default function Epm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>Bluebase give the best service and top customer
+                                    <h1>Lakshya give the best service and top customer
                                         support. Really like to have more projects with you</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">
@@ -185,7 +177,7 @@ export default function Epm() {
                                     <span class="platform-name">
                                         <img src="./assets/imgs/icon-linkedin.svg" alt="Icon"/>
                                     </span>
-                                    <h1>We’ve been using bluebase for a few years, It is very 
+                                    <h1>We’ve been using Lakshya for a few years, It is very 
                                         simple and easy to approach team and management</h1>
                                     <p>One aspect that sets IT Services apart is their proactive approach to security. In today's digital landscape, protecting our sensitive data is of utmost importance.</p>
                                     <div class="author-box d-flex align-items-center">

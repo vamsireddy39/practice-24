@@ -1,8 +1,13 @@
-import React from 'react'
+import React, { useEffect } from 'react';
 import Layout from './Layout'
 import './carrers.css'
+import {Link}from "react-router-dom"
 
 export default function Carrers() {
+    useEffect(() => {
+        // Scroll to the top of the page when the Contact component mounts
+        window.scrollTo(0, 0);
+    }, []); // Runs only on component mount
   return (
   <Layout>
     <div className='content1'>
@@ -16,7 +21,7 @@ export default function Carrers() {
                             <h1 class="section-title fade-in">You have great opportunities</h1>
                             <p>If you are a talented and ambitious individual looking to make a mark in your career,
                                 we invite you to explore our career opportunities.</p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                               <Link to="/contact" class="theme-btn">Book an appointment</Link>
                         </div>
                     </div>
                 </div>
@@ -49,132 +54,7 @@ export default function Carrers() {
 
 
       
-        <section class="service-area service-black-area">
-            <div class="custom-container">
-                <div class="service-section-header section-header d-flex align-items-end justify-content-between">
-                    <div class="left">
-                        <h5 class="section-subtitle">WHAT WE’RE OFFERING</h5>
-                        <h1 class="section-title">Dealing in all professional <br/>IT services.</h1>
-                    </div>
-                    <p>One fundamental aspect of IT services is infrastructure management. This involves the design,
-                        implementation, and maintenance of the hardware, software, networks, and servers.</p>
-                </div>
-
-                <div class="services-list">
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-1.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Development</a></h3>
-                        <p>Our development is pixel perfect in all ways.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-2.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Woo Commerce</a></h3>
-                        <p>We have a best team for your shopping websites.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-3.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">CRM Solutions</a></h3>
-                        <p>We enhance customer experiences for success.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-4.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Web Design</a></h3>
-                        <p>We create vibrant, intuitive and minimalist web</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-6.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Hardware Services</a></h3>
-                        <p>We offers expert assistance
-                            for your IT issues.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/hwd-icon-4.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Cloud Services</a></h3>
-                        <p>we can provide all around
-                            the world.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-7.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Network Security</a></h3>
-                        <p>We have a best team for your shopping websites.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-8.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Monitoring</a></h3>
-                        <p>We enhance customer
-                            experiences for success.</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <img src="./assets/imgs/service-icon-9.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">Email Services</a></h3>
-                        <p>We create vibrant, intuitive
-                            and minimalist web</p>
-                    </div>
-                    <div class="service-card simple-shadow">
-                        <span class="service-badge">Free!</span>
-                        <img src="./assets/imgs/service-icon-5.svg" alt="Service Icon" class="service-icon" />
-                        <h3><a href="">IT Support</a></h3>
-                        <p>We offers expert assistance for your IT issues.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        
-        <section class="career-area">
-            <div class="custom-container">
-                <div class="career-body d-flex">
-                    <div class="career-left">
-                        <h5 class="section-subtitle">OPENING IN OUR COMPANY</h5>
-                        <h1 class="section-title">Job openings
-                            and career
-                            opportunities</h1>
-                    </div>
-
-                    <div class="career-lists">
-                        <div class="career-box">
-                            <span class="location">San Fransico, USA</span>
-                            <h2>Front End Developer - <span>Development</span></h2>
-                            <p>Minimum 5 years experience or above</p>
-                            <div class="career-time">
-                                <span><i class="las la-clock"></i> Full Time</span>
-                                <span><i class="las la-dollar-sign"></i> 10k - 30k</span>
-                            </div>
-                        </div>
-                        <div class="career-box">
-                            <span class="location">Changi, SGD</span>
-                            <h2>Web Developer - <span>Development</span></h2>
-                            <p>Internship and training</p>
-                            <div class="career-time">
-                                <span><i class="las la-clock"></i> Part Time</span>
-                                <span><i class="las la-dollar-sign"></i> 5k - 8k</span>
-                            </div>
-                        </div>
-                        <div class="career-box">
-                            <span class="location">London, UK</span>
-                            <h2>SQL Specialist - <span>Database</span></h2>
-                            <p>0-5 years experience</p>
-                            <div class="career-time">
-                                <span><i class="las la-clock"></i> Full Time</span>
-                                <span><i class="las la-dollar-sign"></i> 10k - 40k</span>
-                            </div>
-                        </div>
-                        <div class="career-box">
-                            <span class="location">Los Angels, USA</span>
-                            <h2>Web Designer - <span>Design</span></h2>
-                            <p>For all level designers and freshers</p>
-                            <div class="career-time">
-                                <span><i class="las la-clock"></i> Full Time</span>
-                                <span><i class="las la-dollar-sign"></i> 30k - 60k</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
+       
         
         <section class="about-service3-area">
             <div class="custom-container">
@@ -184,10 +64,12 @@ export default function Carrers() {
                     </div>
 
                     <div class="content-box">
-                        <h1>Why our services are <br/>
+                        <h1>Why our services are 
                             better than others?</h1>
-                        <p>We don't believe in a one-size-fit-all approach. Our services are carefully customized to suit your specific need, ensuring you to achieve your goals.</p>
-                        <p>We believe in delivering value that extends  your beyond the immediate project. Our services are designed to provide a long-term benefits.</p>
+                        <p>At Lakshya Software Technologies, we believe our careers are uniquely positioned to stand out in the competitive tech landscape due to our distinct approach and values. Here are several key differentiators that make careers 
+                            at Lakshya not only rewarding but also transformative for our team members:</p>
+                            <p>Our culture emphasizes innovation and creativity. We encourage our employees to think outside the box and take ownership of their projects. This empowerment fosters a dynamic environment where new ideas are welcomed,
+                                 leading to groundbreaking solutions that set us apart in the industry.</p>
                         <ul>
                             <li>
                                 <i class="las la-check"></i> PPD Development
@@ -203,109 +85,7 @@ export default function Carrers() {
 
 
         
-        <section class="cta-area cta-style-3">
-            <div class="custom-container">
-                <div class="cta-body text-center">
-                    <img src="./assets/imgs/bg-shape-11.svg" alt="Shape" class="animation-slide-left bg-shape"/>
-                    <div class="our-expert-team-box">
-                        <div class="our-expert-team-box-inner d-flex align-items-center">
-                            <div class="imgs d-flex align-items-center">
-                                <img src="./assets/imgs/small-img-4.png" alt="team" />
-                                <img src="./assets/imgs/small-img-3.png" alt="team" />
-                                <img src="./assets/imgs/small-img-2.png" alt="team" />
-                                <img src="./assets/imgs/small-img-1.png" alt="team" />
-                            </div>
-                        </div>
-                    </div>
-                    <h2>Need any further assitance?</h2>
-                    <p>Feel free to reach out for any inquiries or assistance.</p>
-                    <a href="contact.html" class="theme-btn">Book an appointment now</a>
-
-                </div>
-            </div>
-        </section>
-
-
-        
-        <section class="our-team-2-area our-team-3-area">
-            <div class="custom-container">
-                <div class="our-team-inner">
-                    <img src="./assets/imgs/bg-shape-mentors.svg" alt="Shape" class="animation-slide-left bg-shape" />
-                        
-                    <div class="section-header our-team-2-header d-flex align-items-center justify-content-between w-full">
-                        <img class="bg-shape" src="./assets/imgs/bg-shape-10.svg" alt="Shape" />
-                        <div class="left">
-                            <h5 class="section-subtitle">MENTORS</h5>
-                            <h1 class="section-title">Our leadership and mentors</h1>
-                            <p>Our team is a collective force of top talents, experts, and 
-                                visionaries from diverse fields.</p>
-                        </div>
-
-                        <a href="#" class="theme-btn">Meet our experts now</a>
-                    </div>
-
-                    <div class="our-team-2-lists our-team-3-lists">
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team4.png" alt="Team"/>
-                            </div>
-                            <h2>Jennifer Linda</h2>
-                            <span class="designation">Product Designer</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team5.png" alt="Team"/>
-                            </div>
-                            <h2>Merlin Bullock</h2>
-                            <span class="designation">Business Analyst</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team6.png" alt="Team"/>
-                            </div>
-                            <h2>Beatrix Clara</h2>
-                            <span class="designation">Front End Developer</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team7.png" alt="Team"/>
-                            </div>
-                            <h2>Richard Parker</h2>
-                            <span class="designation">Back End Developer</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team8.png" alt="Team"/>
-                            </div>
-                            <h2>Aminul Ashfaq</h2>
-                            <span class="designation">Devops Engineer</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team9.png" alt="Team"/>
-                            </div>
-                            <h2>Margeret Allan</h2>
-                            <span class="designation">Cloud Expert</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team10.png" alt="Team"/>
-                            </div>
-                            <h2>Mason Williams</h2>
-                            <span class="designation">System Engineer</span>
-                        </div>
-                        <div class="our-team-2-card">
-                            <div class="img-box">
-                                <img src="./assets/imgs/team11.png" alt="Team"/>
-                            </div>
-                            <h2>Emily Frida</h2>
-                            <span class="designation">UX Designer</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
+      
         
         <section class="contact-area">
             <div class="custom-container">
@@ -314,7 +94,7 @@ export default function Carrers() {
                         <div class="contact-form-body">
                             <h5 class="section-subtitle">Contact</h5>
                             <h1 class="section-title">Lets get in touch</h1>
-                            <p>You can reach us anytime via <a href="mailto:bluebase@mail.com">bluebase@mail.com</a></p>
+                            <p>You can reach us anytime via <a href="mailto: contact@lakshya-soft.com"> contact@lakshya-soft.com</a></p>
                             <form action="assets/mail/contact.php" method="POST" class="contact-form">
                                 <div class="input-row">
                                     <div class="input-group">
@@ -335,8 +115,7 @@ export default function Carrers() {
                                 <div class="input-row">
                                     <div class="input-group phone-number">
                                         <select class="number-prefix">
-                                            <option value="uk">UK</option>
-                                            <option value="us">US</option>
+                                            <option value="uk">IND</option>
                                         </select>
                                         <label for="phone_number">Phone Number</label>
                                         <input id="phone_number" type="text" name="phone_number" placeholder="Your Number" />
@@ -377,11 +156,11 @@ export default function Carrers() {
                     <div class="contact-experience">
                         <ul>
                             <li>
-                                <h1>22+ <span>Years</span></h1>
+                                <h1>9+ <span>Years</span></h1>
                                 <p>Field Experience </p>
                             </li>
                             <li>
-                                <h1>950+ <span>Projects</span></h1>
+                                <h1>350+ <span>Projects</span></h1>
                                 <p>Done Around World </p>
                             </li>
                             <li>
@@ -389,7 +168,7 @@ export default function Carrers() {
                                 <p>Client Satisfaction</p>
                             </li>
                             <li>
-                                <h1>1995+ <span>Year</span></h1>
+                                <h1>2015 <span>Year</span></h1>
                                 <p>Established On</p>
                             </li>
                             <li>
@@ -405,22 +184,20 @@ export default function Carrers() {
                                 <img src="./assets/imgs/support-icon.svg" alt="Support" />
                                 <h3>Contact Info</h3>
                                 <p>
-                                    +1 455 1482 236 <br/>
-                                    Bluebase@mail.com
+                                8143233244 <br/>
+                                contact@lakshya-soft.com
                                 </p>
                             </div>
                             <div class="contact-office-info contact-info">
                                 <img src="./assets/imgs/map-icon.svg" alt="Map" />
                                 <h3>Visit our office</h3>
-                                <p>16/9, Down Street
-                                    Edinburgh, Scotland
-                                    United Kingdom</p>
+                                <p>Lakshya Software Technologies Private Limited, Dno 1-89/A/7, Plot No 7, 3rd Floor, Trendz Axis, Hyderabad, Madhapur, Serilingampally, Rangareddy,  Telangana, 500081.</p>
                             </div>
 
                             <ul class="contact-social-links">
                                 <li>
                                     <a href="#">
-                                        <i class="iconoir-dribbble"></i> Dribbble
+                                        <i class="iconoir-facebook"></i> facebook
                                     </a>
                                 </li>
                                 <li>
