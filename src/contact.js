@@ -133,17 +133,16 @@ export default function Contact() {
                                 </div>
                                 <div className="contact-office-info contact-info">
                                     <img src="./assets/imgs/map-icon.svg" alt="Map" />
-                                    <h3>Visit our office</h3>
+                                    {/* <h3>Visit our office</h3> */}
                                     <p>
-                                        LAKSHYA SOFTWARE TECHNOLOGIES PRIVATE LIMITED, DNO 1-89/A/7, PLOT NO 7, 3RD FLOOR,
-                                        TRENDZ AXIS, HYDERABAD, MADHAPUR, SERILINGAMPALLY, RANGAREDDY, Telangana, 500081.
+                                    Lakshya Software Technologies Private Limited, Dno 1-89/A/7, Plot No 7, 3rd Floor, Trendz Axis, Hyderabad, Madhapur, Serilingampally, Rangareddy, Telangana, 500081.
                                     </p>
                                 </div>
 
                                 <ul className="contact-social-links">
                                     <li>
                                         <a href="#">
-                                            <i className="iconoir-dribbble"></i> Dribbble
+                                            <i className="iconoir-facebook"></i> facebook
                                         </a>
                                     </li>
                                     <li>
@@ -169,58 +168,65 @@ export default function Contact() {
 
                 <section>
                     <div className="custom-container mt-5">
-                        <div className="row">
-                            <div className="col-lg-4">
-                                <div className="bgcolor text-center p-4">
-                                    <img src="./assets/imgs/map-icon.svg" alt="Map" />
-                                    <p className="text-center">
-                                        USA Office:
-                                        <br />
-                                        Lakshya Software Technologies LLC.
-                                        <br />
-                                        39111 6 mile rd<br/>Ste 503, Livonia
-                                        <br />
-                                        MI 48152
-                                        <br />
-                                        connectusa@lakshya-soft.com
-                                    </p>
-                                </div>
-                            </div>
+                    <div className="row d-flex align-items-stretch">
+    <div className="col-lg-3">
+        <div className="bgcolor text-center p-4 h-100">
+            <img src="./assets/imgs/map-icon.svg" alt="Map" />
+            <p className="text-center">
+                Vijayawada Office:
+                <br />
+                Lakshya Software Technologies Pvt. Ltd.,
+                <br />
+                D.No : 60, GEV Radha Madhav, Comm Unit. 4, 5th Floor, 9-10, Polyclinic Rd, Siddhartha Nagar, Vijayawada, Andhra Pradesh 520010
+            </p>
+        </div>
+    </div>
+    <div className="col-lg-3">
+        <div className="bgcolor text-center p-4 h-100">
+            <img src="./assets/imgs/map-icon.svg" alt="Map" />
+            <p className="text-center">
+                USA Office:
+                <br />
+                Lakshya Software Technologies LLC.
+                <br />
+                39111 6 mile rd Ste 503, Livonia, MI 48152
+                <br />
+                connectusa@lakshya-soft.com
+            </p>
+        </div>
+    </div>
+    <div className="col-lg-3">
+        <div className="bgcolor text-center p-4 h-100">
+            <img src="./assets/imgs/map-icon.svg" alt="Map" />
+            <p className="text-center">
+                UAE Office:
+                <br />
+                Lakshya Software Technologies
+                <br />
+                79A Street Villa no : 12, Al Satwa - Dubai
+                <br />
+                connectuae@lakshya-soft.com
+                <br />
+                +975 0563976434
+            </p>
+        </div>
+    </div>
+    <div className="col-lg-3">
+        <div className="bgcolor text-center p-4 h-100">
+            <img src="./assets/imgs/map-icon.svg" alt="Map" />
+            <p className="text-center">
+                UK Office:
+                <br />
+                Lakshya Software Technologies
+                <br />
+                Brentwood London U.K
+                <br />
+                +44-7342394160 (UK)
+            </p>
+        </div>
+    </div>
+</div>
 
-                            <div className="col-lg-4">
-                                <div className="bgcolor text-center p-4">
-                                    <img src="./assets/imgs/map-icon.svg" alt="Map" />
-                                    <p>
-                                        UAE Office:
-                                        <br />
-                                        Lakshya Software Technologies
-                                        <br />
-                                        79A Street Villa no : 12
-                                        <br />
-                                        Al Satwa - Dubai
-                                        <br />
-                                        connectuae@lakshya-soft.com
-                                        <br />
-                                        +975 0563976434
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div className="col-lg-4">
-                                <div className="bgcolor text-center p-4">
-                                    <img src="./assets/imgs/map-icon.svg" alt="Map" />
-                                    <p>
-                                        UK Office:
-                                        <br />
-                                        Lakshya Software Technologies
-                                        <br />
-                                        Brentwood <br/>London <br/>U.K
-                                        <br />
-                                        +44-7342394160 (UK)
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </section>
             </section>

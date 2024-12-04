@@ -120,7 +120,7 @@ export default function Footer() {
         <div>
           <h4 >Mail</h4>
           <p>
-            <a href="mailto:bluebase@mail.com">contact@lakshya-soft.com</a> <br/>
+            <a href="mailto:Lakshya@mail.com">contact@lakshya-soft.com</a> <br/>
             
           </p>
         </div>
